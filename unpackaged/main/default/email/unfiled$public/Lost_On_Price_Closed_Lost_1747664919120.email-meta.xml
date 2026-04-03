@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Use when Opp is lost due to our pricing</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>Lost On Price - Closed Lost</name>
+    <relatedEntityType>Opportunity</relatedEntityType>
+    <style>none</style>
+    <subject>{{{Opportunity.Account_Name_Text__c}}} - [project description] - Thank You</subject>
+    <type>custom</type>
+    <uiType>SFX</uiType>
+</EmailTemplate>

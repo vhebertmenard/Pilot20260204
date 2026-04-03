@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>2026 - WorkBoat25 Follow up</name>
+    <style>none</style>
+    <subject>Modular Space Solutions for [business]</subject>
+    <textOnly>Hello! It was great connecting with you at the WorkBoat Show.
+
+BOXX Modular works with maritime teams to support changing space needs through flexible modular buildings, available for lease or purchase.
+
+
+Explore our modular solutions on our website🔗 https://www.boxxmodular.com/
+
+
+To connect with us for more information:
+📩 Reply to this email
+🌐 Visit our website
+📞 Call 877-966-7839 to speak with one of our local experts
+
+We are here to help!</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

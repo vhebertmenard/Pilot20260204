@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>2025-MPA- IBA Show</name>
+    <style>none</style>
+    <subject>{!Account.Name}, let’s connect at the IBA Conference</subject>
+    <textOnly>Hello! Will you be attending the Illinois Bankers Association 2025 Annual Conference next week? MPA Systems will be there and we hope to connect with you.
+
+📍 Visit us at booth #20
+🎁 Enter to win a Yeti Camino Carryall
+💸 Pick up a special coupon for a conference-only offer
+
+
+Financial institutions have been trusting MPA Systems for their modular building and disaster recovery solutions for over 60 years. We&apos;d love to see what needs you may have.
+
+➡️ View Modular Buildings
+ https://www.boxxmodular.com/specialty/bank-credit-union-buildings/
+➡️ Discover our Disaster Recovery Program
+https://www.boxxmodular.com/about/disaster-recovery/
+
+
+To connect with us for more information:
+📩 Reply to this email
+🌐Request a quote
+https://www.boxxmodular.com/about/mpa-systems/
+📞 Call 888-233-1584 to speak with one of our local experts
+
+We are here to help!</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

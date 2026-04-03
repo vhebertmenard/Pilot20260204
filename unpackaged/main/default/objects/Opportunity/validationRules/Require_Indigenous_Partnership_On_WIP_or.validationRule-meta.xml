@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Indigenous_Partnership_On_WIP_or</fullName>
+    <active>true</active>
+    <description>Requires a value in the Indigenous Partnership field to close WIP or Close Won stage. If this doesn't apply to the Opportunity, select the None value.</description>
+    <errorConditionFormula>AND(
+    ISBLANK( Indigenous_Partnership__c ),
+    OR(
+        ISPICKVAL(StageName, "WIP"),
+        ISPICKVAL(StageName, "Closed Won")
+    )
+)</errorConditionFormula>
+    <errorMessage>An Indigenous Partnership value is required for WIP and Closed Won Opportunities.
+Select “None” if this type of partnership doesn't apply.</errorMessage>
+</ValidationRule>

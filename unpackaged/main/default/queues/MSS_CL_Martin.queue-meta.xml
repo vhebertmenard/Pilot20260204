@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>CL Martin Website</description>
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>MSS - CL Martin</name>
+    <queueSobject>
+        <sobjectType>Lead</sobjectType>
+    </queueSobject>
+</Queue>

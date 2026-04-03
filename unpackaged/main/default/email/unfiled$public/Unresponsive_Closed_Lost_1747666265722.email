@@ -1,0 +1,14 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">Hi&nbsp;{{{Recipient.FirstName}}}!<br />
+<br />
+Do you still need the [products quoted] you requested a quote for? If you are all set, that's fine.<br />
+<br />
+I noticed we've been unsuccessful in connecting with you recently and want to make sure you have the information you need.<br />
+<br />
+Kind Regards,<br />
+<br />
+{{{Sender.Signature}}}</body>
+</html>

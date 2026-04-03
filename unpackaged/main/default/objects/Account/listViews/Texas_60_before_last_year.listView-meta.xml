@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Texas_60_before_last_year</fullName>
+    <columns>ACCOUNT.INDUSTRY</columns>
+    <columns>Industry_Segment__c</columns>
+    <columns>ACCOUNT.SIC</columns>
+    <columns>SIC_Code_Description__c</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ACCOUNT.ADDRESS1_STATE_CODE</columns>
+    <columns>CORE.USERS.ALIAS</columns>
+    <columns>ACCOUNT.LAST_ACTIVITY</columns>
+    <columns>ACCOUNT.LAST_UPDATE</columns>
+    <columns>ACCOUNT.CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ACCOUNT.TYPE</field>
+        <operation>equals</operation>
+        <value>,Customer,Prospect</value>
+    </filters>
+    <filters>
+        <field>Active__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <filters>
+        <field>ACCOUNT.RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Account.MSS_Record_Type</value>
+    </filters>
+    <filters>
+        <field>ACCOUNT.SIC</field>
+        <operation>equals</operation>
+        <value>60</value>
+    </filters>
+    <filters>
+        <field>ACCOUNT.ADDRESS1_STATE_CODE</field>
+        <operation>equals</operation>
+        <value>TX</value>
+    </filters>
+    <filters>
+        <field>SIC_Code_Description__c</field>
+        <operation>equals</operation>
+        <value>,"60-DepositryInstit-Banks,Cr.Union",61-Non-depository Credit&amp;LoanInst</value>
+    </filters>
+    <label>Texas 60 before last year</label>
+    <sharedTo>
+        <group>All_BD_Users</group>
+    </sharedTo>
+</ListView>

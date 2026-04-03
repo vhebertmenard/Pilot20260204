@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>2025 - Q1 - Healthcare</name>
+    <style>none</style>
+    <subject>Need More Space to Care for Your Patients at {!Account.Name} ?</subject>
+    <textOnly>Hello! Need more space to care for your patients?
+BOXX Modular provides modular healthcare buildings for clinics, hospitals and labs.
+
+We offer temporary and permanent solutions with fast timelines and cost-effective pricing to meet your needs.
+
+
+Find the perfect building for your practice:
+
+➡️ View Healthcare Buildings
+https://www.boxxmodular.com/specialty/medical-buildings/
+➡️ Request a Free Quote
+ https://www.boxxmodular.com/quote-request/
+
+
+To connect with us for more information:
+📩Reply to this email
+📞 Call 877-966-7839 to speak with one of our local experts
+
+We are here to help!</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

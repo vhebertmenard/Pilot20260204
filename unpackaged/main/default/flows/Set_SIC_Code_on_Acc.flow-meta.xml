@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>55.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <environments>Default</environments>
+    <formulas>
+        <name>SetSICCode</name>
+        <dataType>String</dataType>
+        <expression>CASE( TEXT({!$Record.SIC_Code_Description__c}) ,
+&quot;01-Agriculture/Forestry/Fishing&quot;,&quot;01&quot;,
+&quot;02-Veterinarians&quot;,&quot;02&quot;,
+&quot;07-Agricultural Services&quot;,&quot;07&quot;,
+&quot;08-Forestry&quot;,&quot;08&quot;,
+&quot;09-Fishing Hunting &amp; Trapping&quot;,&quot;09&quot;,
+&quot;10-Mining/Oil&amp;Gas Extrac/Pipeline&quot;,&quot;10&quot;,
+&quot;12-Coal Mining&quot;,&quot;12&quot;,
+&quot;13-Oil &amp; Gas Extraction&quot;,&quot;13&quot;,
+&quot;14-Mining &amp; Quarrying-Nonmetallic Minerals&quot;,&quot;14&quot;,
+&quot;15-Bldg Construction - G.C.&quot;,&quot;15&quot;,
+&quot;15A-Architects &amp; Engineers&quot;,&quot;15A&quot;,
+&quot;16-Heavy Construction - Non bldg&quot;,&quot;16&quot;,
+&quot;17-Construction - Special Trades&quot;,&quot;17&quot;,
+&quot;20-Manufacturing&quot;,&quot;20&quot;,
+&quot;20F-Food Processing&quot;,&quot;20F&quot;,
+&quot;21-Tobacco Products Mfrs&quot;,&quot;21&quot;,
+&quot;22-Textile Mill Products Mfrs&quot;,&quot;22&quot;,
+&quot;23-Apparel &amp; Other Finished Products-Mfrs&quot;,&quot;23&quot;,
+&quot;24-Lumber &amp; Wood Prods Except Furntr Mfrs&quot;,&quot;24&quot;,
+&quot;25-Furniture &amp; Fixtures Mfrs&quot;,&quot;25&quot;,
+&quot;26-Paper &amp; Allied Products Mfrs&quot;,&quot;26&quot;,
+&quot;27-Printing Publishing &amp; Allied Industries&quot;,&quot;27&quot;,
+&quot;28-Chemicals &amp; Allied Products Mfrs&quot;,&quot;28&quot;,
+&quot;28C-Cannabis Mfrs&quot;,&quot;28C&quot;,
+&quot;29-Petroleum Refining &amp; Related Inds Mfrs&quot;,&quot;29&quot;,
+&quot;30-Rubber &amp; Miscellaneous Plastics Mfrs&quot;,&quot;30&quot;,
+&quot;31-Leather &amp; Leather Products Mfrs&quot;,&quot;31&quot;,
+&quot;32-Stone Clay Glass &amp; Concrete Prods Mfrs&quot;,&quot;32&quot;,
+&quot;33-Primary Metal Industries Mfrs&quot;,&quot;33&quot;,
+&quot;34-Fabricated Metal Products Mfrs&quot;,&quot;34&quot;,
+&quot;35-Industrial &amp; Commercial Machinery Mfrs&quot;,&quot;35&quot;,
+&quot;36-Electronic &amp; Other Electrical Equip Mfr&quot;,&quot;36&quot;,
+&quot;37-Transportation Equipment Mfrs&quot;,&quot;37&quot;,
+&quot;373-Ship and Boat Building and Repairing&quot;,&quot;373&quot;,
+&quot;38-Measuring &amp; Analyzing Instruments-Mfrs&quot;,&quot;38&quot;,
+&quot;39-Miscellaneous Manufacturing Inds Mfrs&quot;,&quot;39&quot;,
+&quot;40-Transportation&quot;,&quot;40&quot;,
+&quot;40R-Railroad Transportation&quot;,&quot;40R&quot;,
+&quot;41-Local/Suburban Transit &amp; Hwy Passenger&quot;,&quot;41&quot;,
+&quot;42-Motor Freight Transportation/Warehouse&quot;,&quot;42&quot;,
+&quot;43-U.S. Postal Service&quot;,&quot;43&quot;,
+&quot;44-Water Transportation&quot;,&quot;44&quot;,
+&quot;44P-Ports &amp; Port Operators&quot;,&quot;44P&quot;,
+&quot;45-Transportation By Air&quot;,&quot;45&quot;,
+&quot;46-Pipelines Except Natural Gas&quot;,&quot;46&quot;,
+&quot;47-Travel Agencies &amp; Transp Srvcs&quot;,&quot;47&quot;,
+&quot;48-Communications Services&quot;,&quot;48&quot;,
+&quot;49-Electric,Gas,Water,SanitarySrv&quot;,&quot;49&quot;,
+&quot;50-Wholesale Trade&quot;,&quot;50&quot;,
+&quot;51-Wholesale Trade-Nondurable Goods&quot;,&quot;51&quot;,
+&quot;52-Retail&quot;,&quot;52&quot;,
+&quot;53-General Merchandise Stores&quot;,&quot;53&quot;,
+&quot;54-Food Stores&quot;,&quot;54&quot;,
+&quot;55-Auto Dealers &amp; Gas Stations&quot;,&quot;55&quot;,
+&quot;56-Apparel &amp; Accessory Stores&quot;,&quot;56&quot;,
+&quot;57-Home Furniture &amp; Furnishings Stores&quot;,&quot;57&quot;,
+&quot;58-Eating &amp; Drinking Places&quot;,&quot;58&quot;,
+&quot;59-Miscellaneous Retail&quot;,&quot;59&quot;,
+&quot;60-DepositryInstit-Banks,Cr.Union&quot;,&quot;60&quot;,
+&quot;61-Non-depository Credit&amp;LoanInst&quot;,&quot;61&quot;,
+&quot;62-Security &amp; Commodity Brokers&quot;,&quot;62&quot;,
+&quot;63-Insurance Carriers&quot;,&quot;63&quot;,
+&quot;64-Insurance Agents &amp; Brokers&quot;,&quot;64&quot;,
+&quot;65-Real Estate&quot;,&quot;65&quot;,
+&quot;67-Holding &amp; Other Investment Offices&quot;,&quot;67&quot;,
+&quot;70-Hotels,Camps &amp; Org&apos;l Lodgings&quot;,&quot;70&quot;,
+&quot;72-Personal Services&quot;,&quot;72&quot;,
+&quot;73-Business Services&quot;,&quot;73&quot;,
+&quot;75-Auto Repair, Services, Parking&quot;,&quot;75&quot;,
+&quot;76-Misc. Repair Services&quot;,&quot;76&quot;,
+&quot;78-Motion Pictures&quot;,&quot;78&quot;,
+&quot;79-Amusment Parks &amp; Recreation&quot;,&quot;79&quot;,
+&quot;801-Hospitals&quot;,&quot;801&quot;,
+&quot;803-Clinics&quot;,&quot;803&quot;,
+&quot;805-Medical Offices&quot;,&quot;805&quot;,
+&quot;807-Laboratories&quot;,&quot;807&quot;,
+&quot;809-Special Care (all other)&quot;,&quot;809&quot;,
+&quot;80-Health Services&quot;,&quot;80&quot;,
+&quot;80B-Behavioral Health Services&quot;,&quot;80B&quot;,
+&quot;81-Legal Services&quot;,&quot;81&quot;,
+&quot;82B-College &amp; Universities&quot;,&quot;82B&quot;,
+&quot;82C-Charter Schools&quot;,&quot;82C&quot;,
+&quot;82H-Head Start&quot;,&quot;82H&quot;,
+&quot;82K-Daycare&quot;,&quot;82K&quot;,
+&quot;82N-Public Schools&quot;,&quot;82N&quot;,
+&quot;82P-Priv/Parochial Schools&quot;,&quot;82P&quot;,
+&quot;83-Social Services&quot;,&quot;83&quot;,
+&quot;84-Museum,Galleries,Garden,Zoos&quot;,&quot;84&quot;,
+&quot;86-Churches,Trade Assoc.&amp; Orgs.&quot;,&quot;86&quot;,
+&quot;87-Eng&apos;rs,Architects, Mngmnt Srvs&quot;,&quot;87&quot;,
+&quot;88-Private Households&quot;,&quot;88&quot;,
+&quot;89-Miscellaneous Services Nec&quot;,&quot;89&quot;,
+&quot;91-Gov&apos;t- Admin Offices/Training&quot;,&quot;91&quot;,
+&quot;92-Govt - Corrections/Publ Safety&quot;,&quot;92&quot;,
+&quot;93-Gov&apos;t - Civilian Agencies&quot;,&quot;93&quot;,
+&quot;9451-Gov&apos;t-VA Hospitals&quot;,&quot;9451&quot;,
+&quot;94-Gov&apos;t - Administration-Human Resource Programs&quot;,&quot;94&quot;,
+&quot;95-Gov&apos;t - Housing - Barracks&quot;,&quot;95&quot;,
+&quot;96-Gov&apos;t - Administration Of Economic Programs&quot;,&quot;96&quot;,
+&quot;97&quot;
+)</expression>
+    </formulas>
+    <formulas>
+        <name>WhichSIC</name>
+        <dataType>String</dataType>
+        <expression>CASE({!$Record.SIC_Code__c},&quot;1&quot;,&quot;Agriculture&quot;,&quot;2&quot;,&quot;Healthcare, Emergency Response and Social Services&quot;,&quot;7&quot;,&quot;Agriculture&quot;,&quot;8&quot;,&quot;Agriculture&quot;,&quot;9&quot;,&quot;Agriculture&quot;,&quot;10&quot;,&quot;Oil and Gas Downstream (Refineries/Petrochemicals)&quot;,&quot;12&quot;,&quot;Coal&quot;,&quot;13&quot;,&quot;Oil and Gas Upstream - Drilling&quot;,&quot;14&quot;,&quot;Non-Metals (excl Coal)&quot;,&quot;15&quot;,&quot;Commercial/Industrial&quot;,&quot;15A&quot;,&quot;Commercial/Industrial&quot;,&quot;16&quot;,&quot;Commercial/Industrial&quot;,&quot;17&quot;,&quot;Commercial/Industrial&quot;,&quot;20&quot;,&quot;Manufacturing&quot;,&quot;20F&quot;,&quot;Manufacturing&quot;,&quot;21&quot;,&quot;Manufacturing&quot;,&quot;22&quot;,&quot;Manufacturing&quot;,&quot;23&quot;,&quot;Manufacturing&quot;,&quot;24&quot;,&quot;Manufacturing&quot;,&quot;25&quot;,&quot;Manufacturing&quot;,&quot;26&quot;,&quot;Manufacturing&quot;,&quot;27&quot;,&quot;Manufacturing&quot;,&quot;28&quot;,&quot;Manufacturing&quot;,&quot;28C&quot;,&quot;Manufacturing&quot;,&quot;29&quot;,&quot;Oil and Gas Downstream (Refineries/Petrochemicals)&quot;,&quot;30&quot;,&quot;Manufacturing&quot;,&quot;31&quot;,&quot;Manufacturing&quot;,&quot;32&quot;,&quot;Manufacturing&quot;,&quot;33&quot;,&quot;Metals (Gold, Copper, Silver, Iron)&quot;,&quot;34&quot;,&quot;Metals (Gold, Copper, Silver, Iron)&quot;,&quot;35&quot;,&quot;Manufacturing&quot;,&quot;36&quot;,&quot;Manufacturing&quot;,&quot;37&quot;,&quot;Manufacturing&quot;,&quot;373&quot;,&quot;Manufacturing&quot;,&quot;38&quot;,&quot;Manufacturing&quot;,&quot;39&quot;,&quot;Manufacturing&quot;,&quot;40&quot;,&quot;Transportation and Warehousing&quot;,&quot;40R&quot;,&quot;Transportation and Warehousing&quot;,&quot;41&quot;,&quot;Transportation and Warehousing&quot;,&quot;42&quot;,&quot;Transportation and Warehousing&quot;,&quot;43&quot;,&quot;Other Government (excl Education, Healthcare, Indigenous)&quot;,&quot;44&quot;,&quot;Transportation and Warehousing&quot;,&quot;44P&quot;,&quot;Transportation and Warehousing&quot;,&quot;45&quot;,&quot;Transportation and Warehousing&quot;,&quot;46&quot;,&quot;Oil and Gas Midstream (Infrastructure, Pipelines, Facilities)&quot;,&quot;47&quot;,&quot;Travel Management&quot;,&quot;48&quot;,&quot;Utilities&quot;,&quot;49&quot;,&quot;Utilities&quot;,&quot;50&quot;,&quot;Discretionary (excl Travel Management)&quot;,&quot;51&quot;,&quot;Discretionary (excl Travel Management)&quot;,&quot;52&quot;,&quot;Discretionary (excl Travel Management)&quot;,&quot;53&quot;,&quot;Discretionary (excl Travel Management)&quot;,&quot;54&quot;,&quot;Staples&quot;,&quot;55&quot;,&quot;Transportation and Warehousing&quot;,&quot;56&quot;,&quot;Discretionary (excl Travel Management)&quot;,&quot;57&quot;,&quot;Discretionary (excl Travel Management)&quot;,&quot;58&quot;,&quot;Discretionary (excl Travel Management)&quot;,&quot;59&quot;,&quot;Discretionary (excl Travel Management)&quot;,&quot;60&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,&quot;61&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,&quot;62&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,&quot;63&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,&quot;64&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,&quot;65&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,&quot;67&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,&quot;70&quot;,&quot;Transportation and Warehousing&quot;,&quot;72&quot;,&quot;Discretionary (excl Travel Management)&quot;,&quot;73&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,&quot;75&quot;,&quot;Transportation and Warehousing&quot;,&quot;76&quot;,&quot;Other&quot;,&quot;78&quot;,&quot;Discretionary (excl Travel Management)&quot;,&quot;79&quot;,&quot;Discretionary (excl Travel Management)&quot;,&quot;81&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,&quot;82C&quot;,&quot;Public&quot;,&quot;82H&quot;,&quot;Public&quot;,&quot;82K&quot;,&quot;Commercial/Industrial&quot;,&quot;82N&quot;,&quot;Public&quot;,&quot;82P&quot;,&quot;Private&quot;,&quot;83&quot;,&quot;Healthcare, Emergency Response and Social Services&quot;,&quot;84&quot;,&quot;Discretionary (excl Travel Management)&quot;,&quot;86&quot;,&quot;Other&quot;,&quot;87&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,&quot;88&quot;,&quot;Other&quot;,&quot;89&quot;,&quot;Other&quot;,&quot;91&quot;,&quot;Other Government (excl Education, Healthcare, Indigenous)&quot;,&quot;92&quot;,&quot;Other Government (excl Education, Healthcare, Indigenous)&quot;,&quot;93&quot;,&quot;Other Government (excl Education, Healthcare, Indigenous)&quot;,&quot;9451&quot;,&quot;Healthcare, Emergency Response and Social Services&quot;,&quot;95&quot;,&quot;Defense (Naval Bases, Air Force Bases, Army Bases)&quot;,&quot;96&quot;,&quot;Other Government (excl Education, Healthcare, Indigenous)&quot;,&quot;97&quot;,&quot;Other Government (excl Education, Healthcare, Indigenous)&quot;,&quot;Healthcare, Emergency Response and Social Services&quot;)</expression>
+    </formulas>
+    <formulas>
+        <name>WhichSICforIndustry</name>
+        <dataType>String</dataType>
+        <expression>CASE( {!$Record.SIC_Code__c} ,
+&quot;1&quot;,&quot;Other&quot;,
+&quot;2&quot;,&quot;Healthcare&quot;,
+&quot;7&quot;,&quot;Other&quot;,
+&quot;8&quot;,&quot;Other&quot;,
+&quot;9&quot;,&quot;Other&quot;,
+&quot;10&quot;,&quot;Energy&quot;,
+&quot;12&quot;,&quot;Mining&quot;,
+&quot;13&quot;,&quot;Energy&quot;,
+&quot;14&quot;,&quot;Mining&quot;,
+&quot;15&quot;,&quot;Construction&quot;,
+&quot;15A&quot;,&quot;Construction&quot;,
+&quot;16&quot;,&quot;Construction&quot;,
+&quot;17&quot;,&quot;Construction&quot;,
+&quot;20&quot;,&quot;Other&quot;,
+&quot;20F&quot;,&quot;Other&quot;,
+&quot;21&quot;,&quot;Other&quot;,
+&quot;22&quot;,&quot;Other&quot;,
+&quot;23&quot;,&quot;Other&quot;,
+&quot;24&quot;,&quot;Other&quot;,
+&quot;25&quot;,&quot;Other&quot;,
+&quot;26&quot;,&quot;Other&quot;,
+&quot;27&quot;,&quot;Other&quot;,
+&quot;28&quot;,&quot;Other&quot;,
+&quot;28C&quot;,&quot;Other&quot;,
+&quot;29&quot;,&quot;Energy&quot;,
+&quot;30&quot;,&quot;Other&quot;,
+&quot;31&quot;,&quot;Other&quot;,
+&quot;32&quot;,&quot;Other&quot;,
+&quot;33&quot;,&quot;Mining&quot;,
+&quot;34&quot;,&quot;Mining&quot;,
+&quot;35&quot;,&quot;Other&quot;,
+&quot;36&quot;,&quot;Other&quot;,
+&quot;37&quot;,&quot;Other&quot;,
+&quot;373&quot;,&quot;Other&quot;,
+&quot;38&quot;,&quot;Other&quot;,
+&quot;39&quot;,&quot;Other&quot;,
+&quot;40&quot;,&quot;Other&quot;,
+&quot;40R&quot;,&quot;Other&quot;,
+&quot;41&quot;,&quot;Other&quot;,
+&quot;42&quot;,&quot;Other&quot;,
+&quot;43&quot;,&quot;Government&quot;,
+&quot;44&quot;,&quot;Other&quot;,
+&quot;44P&quot;,&quot;Other&quot;,
+&quot;45&quot;,&quot;Other&quot;,
+&quot;46&quot;,&quot;Energy&quot;,
+&quot;47&quot;,&quot;Other&quot;,
+&quot;48&quot;,&quot;Utilities&quot;,
+&quot;49&quot;,&quot;Utilities&quot;,
+&quot;50&quot;,&quot;Consumer Services&quot;,
+&quot;51&quot;,&quot;Consumer Services&quot;,
+&quot;52&quot;,&quot;Consumer Services&quot;,
+&quot;53&quot;,&quot;Consumer Services&quot;,
+&quot;54&quot;,&quot;Consumer Services&quot;,
+&quot;55&quot;,&quot;Other&quot;,
+&quot;56&quot;,&quot;Consumer Services&quot;,
+&quot;57&quot;,&quot;Consumer Services&quot;,
+&quot;58&quot;,&quot;Consumer Services&quot;,
+&quot;59&quot;,&quot;Consumer Services&quot;,
+&quot;60&quot;,&quot;Professional Services&quot;,
+&quot;61&quot;,&quot;Professional Services&quot;,
+&quot;62&quot;,&quot;Professional Services&quot;,
+&quot;63&quot;,&quot;Professional Services&quot;,
+&quot;64&quot;,&quot;Professional Services&quot;,
+&quot;65&quot;,&quot;Professional Services&quot;,
+&quot;67&quot;,&quot;Professional Services&quot;,
+&quot;70&quot;,&quot;Other&quot;,
+&quot;72&quot;,&quot;Consumer Services&quot;,
+&quot;73&quot;,&quot;Professional Services&quot;,
+&quot;75&quot;,&quot;Other&quot;,
+&quot;76&quot;,&quot;Other&quot;,
+&quot;78&quot;,&quot;Consumer Services&quot;,
+&quot;79&quot;,&quot;Consumer Services&quot;,
+&quot;801&quot;,&quot;Healthcare&quot;,
+&quot;803&quot;,&quot;Healthcare&quot;,
+&quot;805&quot;,&quot;Healthcare&quot;,
+&quot;807&quot;,&quot;Healthcare&quot;,
+&quot;809&quot;,&quot;Healthcare&quot;,
+&quot;80&quot;,&quot;Healthcare&quot;,
+&quot;80B&quot;,&quot;Healthcare&quot;,
+&quot;81&quot;,&quot;Professional Services&quot;,
+&quot;82C&quot;,&quot;Education&quot;,
+&quot;82H&quot;,&quot;Education&quot;,
+&quot;82K&quot;,&quot;Construction&quot;,
+&quot;82N&quot;,&quot;Education&quot;,
+&quot;82P&quot;,&quot;Education&quot;,
+&quot;83&quot;,&quot;Healthcare&quot;,
+&quot;84&quot;,&quot;Consumer Services&quot;,
+&quot;86&quot;,&quot;Other&quot;,
+&quot;87&quot;,&quot;Professional Services&quot;,
+&quot;88&quot;,&quot;Other&quot;,
+&quot;89&quot;,&quot;Other&quot;,
+&quot;91&quot;,&quot;Government&quot;,
+&quot;92&quot;,&quot;Government&quot;,
+&quot;93&quot;,&quot;Government&quot;,
+&quot;9451&quot;,&quot;Healthcare&quot;,
+&quot;94&quot;,&quot;Healthcare&quot;,
+&quot;95&quot;,&quot;Government&quot;,
+&quot;96&quot;,&quot;Government&quot;,
+&quot;Government&quot;
+)</expression>
+    </formulas>
+    <formulas>
+        <name>WhichSICforInustryPt2</name>
+        <dataType>String</dataType>
+        <expression>CASE({!$Record.SIC_Code_Description__c},
+&quot;47-Travel Agencies &amp; Transp Srvcs&quot;,&quot;Other&quot;,
+&quot;48-Communications Services&quot;,&quot;Utilities&quot;,
+&quot;49-Electric,Gas,Water,SanitarySrv&quot;,&quot;Utilities&quot;,
+&quot;50-Wholesale Trade&quot;,&quot;Consumer Services&quot;,
+&quot;51-Wholesale Trade-Nondurable Goods&quot;,&quot;Consumer Services&quot;,
+&quot;52-Retail&quot;,&quot;Consumer Services&quot;,
+&quot;53-General Merchandise Stores&quot;,&quot;Consumer Services&quot;,
+&quot;54-Food Stores&quot;,&quot;Consumer Services&quot;,
+&quot;55-Auto Dealers &amp; Gas Stations&quot;,&quot;Other&quot;,
+&quot;56-Apparel &amp; Accessory Stores&quot;,&quot;Consumer Services&quot;,
+&quot;57-Home Furniture &amp; Furnishings Stores&quot;,&quot;Consumer Services&quot;,
+&quot;58-Eating &amp; Drinking Places&quot;,&quot;Consumer Services&quot;,
+&quot;59-Miscellaneous Retail&quot;,&quot;Consumer Services&quot;,
+&quot;60-DepositryInstit-Banks,Cr.Union&quot;,&quot;Professional Services&quot;,
+&quot;61-Non-depository Credit&amp;LoanInst&quot;,&quot;Professional Services&quot;,
+&quot;62-Security &amp; Commodity Brokers&quot;,&quot;Professional Services&quot;,
+&quot;63-Insurance Carriers&quot;,&quot;Professional Services&quot;,
+&quot;64-Insurance Agents &amp; Brokers&quot;,&quot;Professional Services&quot;,
+&quot;65-Real Estate&quot;,&quot;Professional Services&quot;,
+&quot;67-Holding &amp; Other Investment Offices&quot;,&quot;Professional Services&quot;,
+&quot;70-Hotels,Camps &amp; Org&apos;l Lodgings&quot;,&quot;Other&quot;,
+&quot;72-Personal Services&quot;,&quot;Consumer Services&quot;,
+&quot;73-Business Services&quot;,&quot;Professional Services&quot;,
+&quot;75-Auto Repair, Services, Parking&quot;,&quot;Other&quot;,
+&quot;76-Misc. Repair Services&quot;,&quot;Other&quot;,
+&quot;78-Motion Pictures&quot;,&quot;Consumer Services&quot;,
+&quot;79-Amusment Parks &amp; Recreation&quot;,&quot;Consumer Services&quot;,
+&quot;801-Hospitals&quot;,&quot;Healthcare&quot;,
+&quot;803-Clinics&quot;,&quot;Healthcare&quot;,
+&quot;805-Medical Offices&quot;,&quot;Healthcare&quot;,
+&quot;807-Laboratories&quot;,&quot;Healthcare&quot;,
+&quot;809-Special Care (all other)&quot;,&quot;Healthcare&quot;,
+&quot;80-Health Services&quot;,&quot;Healthcare&quot;,
+&quot;80B-Behavioral Health Services&quot;,&quot;Healthcare&quot;,
+&quot;81-Legal Services&quot;,&quot;Professional Services&quot;,
+&quot;82C-Charter Schools&quot;,&quot;Education&quot;,
+&quot;82H-Head Start&quot;,&quot;Education&quot;,
+&quot;82K-Daycare&quot;,&quot;Construction&quot;,
+&quot;82N-Public Schools&quot;,&quot;Education&quot;,
+&quot;82P-Priv/Parochial Schools&quot;,&quot;Education&quot;,
+&quot;83-Social Services&quot;,&quot;Healthcare&quot;,
+&quot;84-Museum,Galleries,Garden,Zoos&quot;,&quot;Consumer Services&quot;,
+&quot;86-Churches,Trade Assoc.&amp; Orgs.&quot;,&quot;Other&quot;,
+&quot;87-Eng&apos;rs,Architects, Mngmnt Srvs&quot;,&quot;Professional Services&quot;,
+&quot;88-Private Households&quot;,&quot;Other&quot;,
+&quot;89-Miscellaneous Services Nec&quot;,&quot;Other&quot;,
+&quot;91-Gov&apos;t- Admin Offices/Training&quot;,&quot;Government&quot;,
+&quot;92-Govt - Corrections/Publ Safety&quot;,&quot;Government&quot;,
+&quot;93-Gov&apos;t - Civilian Agencies&quot;,&quot;Government&quot;,
+&quot;9451-Gov&apos;t-VA Hospitals&quot;,&quot;Healthcare&quot;,
+&quot;94-Gov&apos;t - Administration-Human Resource Programs&quot;,&quot;Healthcare&quot;,
+&quot;95-Gov&apos;t - Housing - Barracks&quot;,&quot;Government&quot;,
+&quot;96-Gov&apos;t - Administration Of Economic Programs&quot;,&quot;Government&quot;,
+&quot;Government&quot;
+)</expression>
+    </formulas>
+    <formulas>
+        <name>WhichSICPt2</name>
+        <dataType>String</dataType>
+        <expression>CASE({!$Record.SIC_Code_Description__c},
+&quot;60-DepositryInstit-Banks,Cr.Union&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,
+&quot;61-Non-depository Credit&amp;LoanInst&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,
+&quot;62-Security &amp; Commodity Brokers&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,
+&quot;63-Insurance Carriers&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,
+&quot;64-Insurance Agents &amp; Brokers&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,
+&quot;65-Real Estate&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,
+&quot;67-Holding &amp; Other Investment Offices&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,
+&quot;70-Hotels,Camps &amp; Org&apos;l Lodgings&quot;,&quot;Transportation and Warehousing&quot;,
+&quot;72-Personal Services&quot;,&quot;Discretionary (excl Travel Management)&quot;,
+&quot;73-Business Services&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,
+&quot;75-Auto Repair, Services, Parking&quot;,&quot;Transportation and Warehousing&quot;,
+&quot;76-Misc. Repair Services&quot;,&quot;Other&quot;,
+&quot;78-Motion Pictures&quot;,&quot;Discretionary (excl Travel Management)&quot;,
+&quot;79-Amusment Parks &amp; Recreation&quot;,&quot;Discretionary (excl Travel Management)&quot;,
+&quot;801-Hospitals&quot;,&quot;Healthcare, Emergency Response and Social Services&quot;,
+&quot;803-Clinics&quot;,&quot;Healthcare, Emergency Response and Social Services&quot;,
+&quot;805-Medical Offices&quot;,&quot;Healthcare, Emergency Response and Social Services&quot;,
+&quot;807-Laboratories&quot;,&quot;Healthcare, Emergency Response and Social Services&quot;,
+&quot;809-Special Care (all other)&quot;,&quot;Healthcare, Emergency Response and Social Services&quot;,
+&quot;80-Health Services&quot;,&quot;Healthcare, Emergency Response and Social Services&quot;,
+&quot;80B-Behavioral Health Services&quot;,&quot;Healthcare, Emergency Response and Social Services&quot;,
+&quot;81-Legal Services&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,
+&quot;82B-College &amp; Universities&quot;,&quot;?&quot;,
+&quot;82C-Charter Schools&quot;,&quot;Public&quot;,
+&quot;82H-Head Start&quot;,&quot;Public&quot;,
+&quot;82K-Daycare&quot;,&quot;Commercial/Industrial&quot;,
+&quot;82N-Public Schools&quot;,&quot;Public&quot;,
+&quot;82P-Priv/Parochial Schools&quot;,&quot;Private&quot;,
+&quot;83-Social Services&quot;,&quot;Healthcare, Emergency Response and Social Services&quot;,
+&quot;84-Museum,Galleries,Garden,Zoos&quot;,&quot;Discretionary (excl Travel Management)&quot;,
+&quot;86-Churches,Trade Assoc.&amp; Orgs.&quot;,&quot;Other&quot;,
+&quot;87-Eng&apos;rs,Architects, Mngmnt Srvs&quot;,&quot;Information and Professional Services (excl Travel Management)&quot;,
+&quot;88-Private Households&quot;,&quot;Other&quot;,
+&quot;89-Miscellaneous Services Nec&quot;,&quot;Other&quot;,
+&quot;91-Gov&apos;t- Admin Offices/Training&quot;,&quot;Other Government (excl Education, Healthcare, Indigenous)&quot;,
+&quot;92-Govt - Corrections/Publ Safety&quot;,&quot;Other Government (excl Education, Healthcare, Indigenous)&quot;,
+&quot;93-Gov&apos;t - Civilian Agencies&quot;,&quot;Other Government (excl Education, Healthcare, Indigenous)&quot;,
+&quot;9451-Gov&apos;t-VA Hospitals&quot;,&quot;Healthcare, Emergency Response and Social Services&quot;,
+&quot;94-Gov&apos;t - Administration-Human Resource Programs&quot;,&quot;Healthcare, Emergency Response and Social Services&quot;,
+&quot;95-Gov&apos;t - Housing - Barracks&quot;,&quot;Defense (Naval Bases, Air Force Bases, Army Bases)&quot;,
+&quot;Other Government (excl Education, Healthcare, Indigenous)&quot;
+)</expression>
+    </formulas>
+    <interviewLabel>Set SIC Code {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Set SIC Code on Acc</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Set_SIC_Code</name>
+        <label>Set SIC Code</label>
+        <locationX>176</locationX>
+        <locationY>311</locationY>
+        <inputAssignments>
+            <field>SIC_Code__c</field>
+            <value>
+                <elementReference>SetSICCode</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Set_SIC_Code</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>SIC_Code_Description__c</field>
+            <operator>IsChanged</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <object>Account</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+    <triggerOrder>1</triggerOrder>
+</Flow>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApprovalProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>false</active>
+    <allowRecall>true</allowRecall>
+    <allowedSubmitters>
+        <type>owner</type>
+    </allowedSubmitters>
+    <approvalPageFields>
+        <field>Account</field>
+        <field>Name</field>
+        <field>Owner</field>
+        <field>Division_Region__c</field>
+        <field>StageName</field>
+        <field>Estimated_Contract_Value__c</field>
+        <field>Term__c</field>
+        <field>Term_Length__c</field>
+        <field>Description</field>
+    </approvalPageFields>
+    
+    
+    
+    
+    
+    
+    
+    
+    <approvalStep>
+        <allowDelegate>false</allowDelegate>
+        <assignedApprover>
+            <approver>
+                <type>userHierarchyField</type>
+            </approver>
+        </assignedApprover>
+        <entryCriteria>
+            <criteriaItems>
+                <field>Opportunity.Division_Region__c</field>
+                <operation>equals</operation>
+                <value>Black Diamond Capital</value>
+            </criteriaItems>
+        </entryCriteria>
+        <ifCriteriaNotMet>GotoNextStep</ifCriteriaNotMet>
+        <label>Notify Corporate Approver</label>
+        <name>Notify_Corporate_Approver</name>
+        <rejectBehavior>
+            <type>RejectRequest</type>
+        </rejectBehavior>
+    </approvalStep>
+    
+    
+    <description>In order for an opportunity to be marked as cancelled, it must be approved by the users respective sales/branch manager.</description>
+    <emailTemplate>Approval_Process/Cancelled_Opportunity_Approval_Required</emailTemplate>
+    <enableMobileDeviceAccess>false</enableMobileDeviceAccess>
+    <entryCriteria>
+        <criteriaItems>
+            <field>Opportunity.Reason_s_Won_Lost_Cancelled__c</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+    </entryCriteria>
+    <finalApprovalActions>
+        <action>
+            <name>Opportunity_Cancelled</name>
+            <type>FieldUpdate</type>
+        </action>
+        <action>
+            <name>uncheck_the_box</name>
+            <type>FieldUpdate</type>
+        </action>
+    </finalApprovalActions>
+    <finalApprovalRecordLock>true</finalApprovalRecordLock>
+    <finalRejectionActions>
+        <action>
+            <name>Cancelled_Opportunity_Rejected</name>
+            <type>Alert</type>
+        </action>
+        <action>
+            <name>uncheck_the_box</name>
+            <type>FieldUpdate</type>
+        </action>
+    </finalRejectionActions>
+    <finalRejectionRecordLock>false</finalRejectionRecordLock>
+    <initialSubmissionActions>
+        <action>
+            <name>In_Cancellation_process</name>
+            <type>FieldUpdate</type>
+        </action>
+    </initialSubmissionActions>
+    <label>SFDC Approval for Cancelled Opportunity</label>
+    <nextAutomatedApprover>
+        <useApproverFieldOfRecordOwner>false</useApproverFieldOfRecordOwner>
+        <userHierarchyField>Manager</userHierarchyField>
+    </nextAutomatedApprover>
+    <processOrder>1</processOrder>
+    <recordEditability>AdminOrCurrentApprover</recordEditability>
+    <showApprovalHistory>true</showApprovalHistory>
+</ApprovalProcess>

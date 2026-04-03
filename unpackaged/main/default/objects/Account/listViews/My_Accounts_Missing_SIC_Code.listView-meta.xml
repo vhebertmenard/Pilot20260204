@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>My_Accounts_Missing_SIC_Code</fullName>
+    <columns>ACCOUNT.INDUSTRY</columns>
+    <columns>Industry_Segment__c</columns>
+    <columns>ACCOUNT.SIC</columns>
+    <columns>SIC_Code__c</columns>
+    <columns>SIC_DESC</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ACCOUNT.ADDRESS1_STATE_CODE</columns>
+    <columns>CORE.USERS.ALIAS</columns>
+    <columns>ACCOUNT.LAST_UPDATE</columns>
+    <columns>ACCOUNT.CREATED_DATE</columns>
+    <filterScope>Mine</filterScope>
+    <filters>
+        <field>SIC_Code_Description__c</field>
+        <operation>equals</operation>
+    </filters>
+    <filters>
+        <field>Active__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <label>My Accounts Missing - SIC Code</label>
+    <sharedTo>
+        <group>All_BD_Users</group>
+        <group>All_Vanguard</group>
+    </sharedTo>
+</ListView>

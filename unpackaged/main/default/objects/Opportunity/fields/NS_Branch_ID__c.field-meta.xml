@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NS_Branch_ID__c</fullName>
+    <externalId>false</externalId>
+    <formula>Case( Branch__c ,
+'1001 - CORP - Black Diamond Head Office','20',
+'CORP - Board', '21',
+'CORP - Human Resources', '22',
+'CORP - Communications/Events/GR', '24',
+'CORP - Investor Relations &amp; Corp Dev', '30',
+'CORP - CEO Office', '31',
+'CORP - CFO Office', '32',
+'CORP - Real Estate', '33',
+'CORP - Office Services', '34',
+'CORP - Legal', '35',
+'CORP - Accounting', '36',
+'CORP - Treasury', '37',
+'CORP - Tax', '38',
+'CORP - TD&amp;S', '39',
+'CORP - Information Technology', '40',
+'CORP - ERP', '41',
+'MSS - Head Office', '43',
+'MSS - Marketing', '44',
+'MSS - Operational Excellence', '45',
+'MSS - Product Management', '46',
+'MSS - Engineering', '47',
+'MSS - Canada East Head Office', '48',
+'MSS - Canada West Head Office', '49',
+'MSS - US Head Office', '50',
+'BOXX Nanaimo', '51',
+'BOXX Langley', '52',
+'BOXX Prince George', '53',
+'MSS - Fort St. John, BC', '54',
+'MSS - Terrace, BC', '55',
+'BOXX Kelowna', '56',
+'BOXX Calgary', '57',
+'BOXX Edmonton', '58',
+'BOXX Saskatchewan', '59',
+'BOXX Stoney Creek', '61',
+'BOXX CL Martin', '62',
+'BOXX Ottawa', '63',
+'BOXX Modular Montreal', '64',
+'BOXX Moncton', '65',
+'BOXX Schiavi', '66',
+'BOXX Marietta', '67',
+'BOXX Raleigh', '68',
+'BOXX Charlotte', '69',
+'BOXX Atlanta', '70',
+'BOXX Fort Worth', '71',
+'BOXX Dallas', '71',
+'BOXX Houston', '72',
+'Major Projects California', '73',
+'BOXX MPA', '74',
+'BOXX Winnipeg', '60',
+'0'
+
+)</formula>
+    <label>NS Branch ID</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>2025 - Q2 - MPA (60, 61)</name>
+    <style>none</style>
+    <subject>Want {!Account.Name} to be the first financial institution back after a disaster?</subject>
+    <textOnly>Hello! Is your financial institution able to support seamless operations and keep your money moving during crucial phases such as remodeling, expansions, new construction, and disaster recovery?
+MPA Systems delivers transportable, modular financial facilities that are expertly designed to meet your unique needs and ensure business continuity during challenging times.
+With our flexible purchase and leasing options, we can help you get the building you need while keeping your budget in check.
+
+Explore our expertly designed buildings and continuity services today:
+➡️ Modular Bank &amp; Credit Union Buildings
+https://www.boxxmodular.com/specialty/bank-credit-union-buildings/
+➡️ Rapid Disaster Recovery Program
+https://www.boxxmodular.com/about/disaster-recovery/
+
+Want more information? Connect with us:
+📩 Reply to this email
+📞 Call 888-233-1584 to speak with an MPA expert
+🌐 Request a quote
+https://www.boxxmodular.com/quote-request/
+
+For over 60 years, MPA Systems has been here to help!
+---
+Come visit us! We&apos;re thrilled to be attending:
+⭐ May 7-9, Louisiana Banker&apos;s Association at Booth 19
+⭐ May 12-24, Oklahoma Banker&apos;s Association at Booth 15
+Where we&apos;ll be hosting giveaways and sharing how we can keep your money moving after a disaster.
+We look forward to meeting you!</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

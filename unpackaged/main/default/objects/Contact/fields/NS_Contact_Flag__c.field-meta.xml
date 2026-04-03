@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NS_Contact_Flag__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Used to trigger Boomi updates to Accounting Contacts</description>
+    <label>NS Contact Flag</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

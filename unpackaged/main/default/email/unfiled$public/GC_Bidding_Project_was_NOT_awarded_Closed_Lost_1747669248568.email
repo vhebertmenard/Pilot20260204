@@ -1,0 +1,14 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">Hi&nbsp;{{{Recipient.FirstName}}}!<br />
+<br />
+I want to express my gratitude for your interest in getting a quote from BOXX Modular for the [project description] project. It's unfortunate&nbsp;{{{Opportunity.Account_Name_Text__c}}} was not awarded the project, but of course there are lots more.<br />
+<br />
+We at BOXX Modular hope to have the opportunity to work with you on a future project. Don't hesitate to reach out to&nbsp;{{{Opportunity.Sales_Rep_Name__c}}} as future projects come up.<br />
+<br />
+Kind Regards,<br />
+<br />
+{{{Sender.Signature}}}</body>
+</html>

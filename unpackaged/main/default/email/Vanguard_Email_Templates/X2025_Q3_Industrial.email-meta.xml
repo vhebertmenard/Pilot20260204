@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>2025 - Q3 - Industrial</name>
+    <style>none</style>
+    <subject>Durable Workspace for {!Account.Name}</subject>
+    <textOnly>Hello! Are you looking for an affordable office solution built to withstand tough industrial conditions?
+
+BOXX Modular sells and leases modular office buildings that can be delivered quickly to support your operations.
+
+
+View Our Products:
+➡️ Modular Offices
+https://www.boxxmodular.com/offices/complexes/
+➡️ Specialty Custom Buildings
+https://www.boxxmodular.com/offices/complexes/
+
+
+To connect with us for more information:
+📩 Reply to this email
+🌐 Request a quote on our website -  https://www.boxxmodular.com/quote-request/
+📞 Call 877-966-7839 to speak with one of our local experts
+
+We are here to help!</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

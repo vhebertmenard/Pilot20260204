@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+        <help><!-- Used to divide revenue from Sale Rent &amp; Operations --></help>
+        <label><!-- QL Product Type --></label>
+        <name>QL_Product_Type__c</name>
+    </CustomFieldTranslation>

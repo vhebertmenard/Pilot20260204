@@ -1,0 +1,746 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>52.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <processMetadataValues>
+            <name>index</name>
+            <value>
+                <numberValue>0.0</numberValue>
+            </value>
+        </processMetadataValues>
+        <name>myDecision</name>
+        <label>myDecision</label>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>myDecision3</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>default</defaultConnectorLabel>
+        <rules>
+            <name>myRule_1</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <processMetadataValues>
+                    <name>inputDataType</name>
+                    <value>
+                        <stringValue>Boolean</stringValue>
+                    </value>
+                </processMetadataValues>
+                <processMetadataValues>
+                    <name>leftHandSideType</name>
+                    <value>
+                        <stringValue>String</stringValue>
+                    </value>
+                </processMetadataValues>
+                <processMetadataValues>
+                    <name>operatorDataType</name>
+                    <value>
+                        <stringValue>String</stringValue>
+                    </value>
+                </processMetadataValues>
+                <processMetadataValues>
+                    <name>rightHandSideType</name>
+                    <value>
+                        <stringValue>Boolean</stringValue>
+                    </value>
+                </processMetadataValues>
+                <leftValueReference>myVariable_current.Country</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <processMetadataValues>
+                    <name>inputDataType</name>
+                    <value>
+                        <stringValue>Boolean</stringValue>
+                    </value>
+                </processMetadataValues>
+                <processMetadataValues>
+                    <name>leftHandSideType</name>
+                    <value>
+                        <stringValue>String</stringValue>
+                    </value>
+                </processMetadataValues>
+                <processMetadataValues>
+                    <name>operatorDataType</name>
+                    <value>
+                        <stringValue>String</stringValue>
+                    </value>
+                </processMetadataValues>
+                <processMetadataValues>
+                    <name>rightHandSideType</name>
+                    <value>
+                        <stringValue>Boolean</stringValue>
+                    </value>
+                </processMetadataValues>
+                <leftValueReference>myVariable_current.Opportunity_Country__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>myRule_1_A1</targetReference>
+            </connector>
+            <label>Check if Country is blank</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <processMetadataValues>
+            <name>index</name>
+            <value>
+                <numberValue>1.0</numberValue>
+            </value>
+        </processMetadataValues>
+        <name>myDecision3</name>
+        <label>myDecision3</label>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>default</defaultConnectorLabel>
+        <rules>
+            <name>myRule_4</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <processMetadataValues>
+                    <name>inputDataType</name>
+                    <value>
+                        <stringValue>Boolean</stringValue>
+                    </value>
+                </processMetadataValues>
+                <processMetadataValues>
+                    <name>leftHandSideType</name>
+                    <value>
+                        <stringValue>String</stringValue>
+                    </value>
+                </processMetadataValues>
+                <processMetadataValues>
+                    <name>operatorDataType</name>
+                    <value>
+                        <stringValue>String</stringValue>
+                    </value>
+                </processMetadataValues>
+                <processMetadataValues>
+                    <name>rightHandSideType</name>
+                    <value>
+                        <stringValue>Boolean</stringValue>
+                    </value>
+                </processMetadataValues>
+                <leftValueReference>myVariable_current.Opportunity_Province_State_Territory__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <processMetadataValues>
+                    <name>inputDataType</name>
+                    <value>
+                        <stringValue>Boolean</stringValue>
+                    </value>
+                </processMetadataValues>
+                <processMetadataValues>
+                    <name>leftHandSideType</name>
+                    <value>
+                        <stringValue>String</stringValue>
+                    </value>
+                </processMetadataValues>
+                <processMetadataValues>
+                    <name>operatorDataType</name>
+                    <value>
+                        <stringValue>String</stringValue>
+                    </value>
+                </processMetadataValues>
+                <processMetadataValues>
+                    <name>rightHandSideType</name>
+                    <value>
+                        <stringValue>Boolean</stringValue>
+                    </value>
+                </processMetadataValues>
+                <leftValueReference>myVariable_current.State</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>myRule_4_A1</targetReference>
+            </connector>
+            <label>Check If state is Blank</label>
+        </rules>
+    </decisions>
+    <description>For new Web Leads set the Country and State under the company information section</description>
+    <formulas>
+        <processMetadataValues>
+            <name>originalFormula</name>
+            <value>
+                <stringValue>Case( ([Lead].Opportunity_Country__c ) ,
+&quot;US&quot;,&quot;United States&quot;,
+&quot;USA&quot;,&quot;United Sates&quot;,
+&quot;CA&quot;,&quot;Canada&quot;,
+&quot;CAN&quot;,&quot;Canada&quot;,
+&quot;AUS&quot;,&quot;Australia&quot;,
+&quot;AU&quot;,&quot;Australia&quot;,&quot;&quot;
+)</stringValue>
+            </value>
+        </processMetadataValues>
+        <name>formula_2_myRule_1_A1_7173447680</name>
+        <dataType>String</dataType>
+        <expression>Case( ({!myVariable_current.Opportunity_Country__c} ) ,
+&quot;US&quot;,&quot;United States&quot;,
+&quot;USA&quot;,&quot;United Sates&quot;,
+&quot;CA&quot;,&quot;Canada&quot;,
+&quot;CAN&quot;,&quot;Canada&quot;,
+&quot;AUS&quot;,&quot;Australia&quot;,
+&quot;AU&quot;,&quot;Australia&quot;,&quot;&quot;
+)</expression>
+    </formulas>
+    <formulas>
+        <processMetadataValues>
+            <name>originalFormula</name>
+            <value>
+                <stringValue>Case( [Lead].Country ,
+&quot;United States&quot;,
+Case( UPPER([Lead].Opportunity_Province_State_Territory__c ),
+&quot;ALABAMA&quot;, &quot;Alabama&quot;,
+&quot;ALASKA&quot; , &quot;Alaska&quot;,
+&quot;ARIZONA&quot;, &quot;Arizona&quot;,
+&quot;ARKANSAS&quot;,&quot;Arkansas&quot;,
+&quot;CALIFORNIA&quot;,&quot;California&quot;,
+&quot;CALIFORNIA&quot;,&quot;California&quot;,
+&quot;CONNECTICUT&quot;,&quot;Connecticut&quot;,
+&quot;DELAWARE&quot;,&quot;Delaware&quot;,
+&quot;FLORIDA&quot;,&quot;Florida&quot;,
+&quot;GEORGIA&quot;,&quot;Georgia&quot;,
+&quot;HAWAII&quot;,&quot;Hawaii&quot;,
+&quot;IDAHO&quot;,&quot;Idaho&quot;,
+&quot;ILLINOIS&quot;,&quot;Illinois&quot;,
+&quot;INDIANA&quot;,&quot;Indiana&quot;,
+&quot;IOWA&quot;,&quot;Iowa&quot;,
+&quot;KANSAS&quot;,&quot;Kansas&quot;,
+&quot;KENTUCKY&quot;,&quot;Kentucky&quot;,
+&quot;LOUISIANA&quot;,&quot;Louisiana&quot;,
+&quot;MAINE&quot;,&quot;Maine&quot;,
+&quot;MARYLAND&quot;,&quot;Maryland&quot;,
+&quot;MASSACHUSETTS&quot;,&quot;Massachusetts&quot;,
+&quot;MICHIGAN&quot;,&quot;Michigan&quot;,
+&quot;MINNESOTA&quot;,&quot;Minnesota&quot;,
+&quot;MISSISSIPPI&quot;,&quot;Mississippi&quot;,
+&quot;MISSOURI&quot;,&quot;Missouri&quot;,
+&quot;NEBRASKA&quot;,&quot;Nebraska&quot;,
+&quot;NEVADA&quot;,&quot;Nevada&quot;,
+&quot;NEW HAMPSHIRE&quot;,&quot;New Hampshire&quot;,
+&quot;NEW JERSEY&quot;,&quot;New Jersey&quot;,
+&quot;New Mexico&quot;,&quot;New Mexico&quot;,
+&quot;NEW YORK&quot;,&quot;New York&quot;,
+&quot;NORTH CAROLINA&quot;,&quot;North Carolina&quot;,
+&quot;NORTH DAKOTA&quot;,&quot;North Dakota&quot;,
+&quot;OHIO&quot;,&quot;Ohio&quot;,
+&quot;OKLAHOMA&quot;,&quot;Oklahoma&quot;,
+&quot;OREGON&quot;,&quot;Oregon&quot;,
+&quot;PENNSYLVANIA&quot;,&quot;Pennsylvania&quot;,
+&quot;RHODE ISLAND&quot;,&quot;Rhode Island&quot;,
+&quot;SOUTH CAROLINA&quot;,&quot;South Carolina&quot;,
+&quot;SOUTH DAKOTA&quot;,&quot;South Dakota&quot;,
+&quot;TENNESSEE&quot;,&quot;Tennessee&quot;,
+&quot;TEXAS&quot;,&quot;Texas&quot;,
+&quot;UTAH&quot;,&quot;Utah&quot;,
+&quot;VERMONT&quot;,&quot;Vermont&quot;,
+&quot;VIRGINIA&quot;,&quot;Virginia&quot;,
+&quot;WASHINGTON&quot;,&quot;Washington&quot;,
+&quot;WEST VIRGINIA&quot;,&quot;West Virginia&quot;,
+&quot;WISCONSIN&quot;,&quot;Wisconsin&quot;,
+&quot;WYOMING&quot;,&quot;Wyoming&quot;,
+
+
+&quot;AL&quot;,&quot;Alabama&quot;,
+&quot;AK&quot;,&quot;Alaska&quot;,
+&quot;AZ&quot;,&quot;Arizona&quot;,
+&quot;AR&quot;,&quot;Arkansas&quot;,
+&quot;CA&quot;,&quot;California&quot;,
+&quot;CO&quot;,&quot;Colorado&quot;,
+&quot;CT&quot;,&quot;Connecticut&quot;,
+&quot;DE&quot;,&quot;Delaware&quot;,
+&quot;FL&quot;,&quot;Florida&quot;,
+&quot;GA&quot;,&quot;Georgia&quot;,
+&quot;HI&quot;,&quot;Hawaii&quot;,
+&quot;ID&quot;,&quot;Idaho&quot;,
+&quot;IL&quot;,&quot;Illinois&quot;,
+&quot;IN&quot;,&quot;Indiana&quot;,
+&quot;IA&quot;,&quot;Iowa&quot;,
+&quot;KS&quot;,&quot;Kansas&quot;,
+&quot;KY&quot;,&quot;Kentucky&quot;,
+&quot;LA&quot;,&quot;Louisiana&quot;,
+&quot;ME&quot;,&quot;Maine&quot;,
+&quot;MD&quot;,&quot;Maryland&quot;,
+&quot;MA&quot;,&quot;Massachusetts&quot;,
+&quot;MI&quot;,&quot;Michigan&quot;,
+&quot;MN&quot;,&quot;Minnesota&quot;,
+&quot;MS&quot;,&quot;Mississippi&quot;,
+&quot;MO&quot;,&quot;Missouri&quot;,
+&quot;MT&quot;,&quot;Montana&quot;,
+&quot;NE&quot;,&quot;Nebraska&quot;,
+&quot;NV&quot;,&quot;Nevada&quot;,
+&quot;NH&quot;,&quot;New Hampshire&quot;,
+&quot;NJ&quot;,&quot;New Jersey&quot;,
+&quot;NM&quot;,&quot;New Mexico&quot;,
+&quot;NY&quot;,&quot;New York&quot;,
+&quot;NC&quot;,&quot;North Carolina&quot;,
+&quot;ND&quot;,&quot;North Dakota&quot;,
+&quot;OH&quot;,&quot;Ohio&quot;,
+&quot;OK&quot;,&quot;Oklahoma&quot;,
+&quot;OR&quot;,&quot;Oregon&quot;,
+&quot;PA&quot;,&quot;Pennsylvania&quot;,
+&quot;RI&quot;,&quot;Rhode Island&quot;,
+&quot;SC&quot;,&quot;South Carolina&quot;,
+&quot;SD&quot;,&quot;South Dakota&quot;,
+&quot;TN&quot;,&quot;Tennessee&quot;,
+&quot;TX&quot;,&quot;Texas&quot;,
+&quot;UT&quot;,&quot;Utah&quot;,
+&quot;VT&quot;,&quot;Vermont&quot;,
+&quot;VA&quot;,&quot;Virginia&quot;,
+&quot;WA&quot;,&quot;Washington&quot;,
+&quot;WV&quot;,&quot;West Virginia&quot;,
+&quot;WI&quot;,&quot;Wisconsin&quot;,
+&quot;WY&quot;,&quot;Wyoming&quot;,
+&quot;&quot;
+),
+
+&quot;Canada&quot;,
+CASE(UPPER([Lead].Opportunity_Province_State_Territory__c),
+
+&quot;Newfoundland and Labrador&quot;,&quot;Newfoundland and Labrador&quot;,
+&quot;Prince Edward Island&quot;,&quot;Prince Edward Island&quot;,
+&quot;Nova Scotia&quot;,&quot;Nova Scotia&quot;,
+&quot;New Brunswick&quot;,&quot;New Brunswick&quot;,
+&quot;Quebec&quot;,&quot;Quebec&quot;,
+&quot;Ontario&quot;,&quot;Ontario&quot;,
+&quot;Manitoba&quot;,&quot;Manitoba&quot;,
+&quot;Saskatchewan&quot;,&quot;Saskatchewan&quot;,
+&quot;Alberta&quot;,&quot;Alberta&quot;,
+&quot;British Columbia&quot;,&quot;British Columbia&quot;,
+&quot;Yukon&quot;,&quot;Yukon&quot;,
+&quot;Northwest Territories&quot;,&quot;Northwest Territories&quot;,
+&quot;Nunavut&quot;,&quot;Nunavut&quot;,
+
+
+&quot;NL&quot;,&quot;Newfoundland and Labrador&quot;,
+&quot;PE&quot;,&quot;Prince Edward Island&quot;,
+&quot;NS&quot;,&quot;Nova Scotia&quot;,
+&quot;NB&quot;,&quot;New Brunswick&quot;,
+&quot;QC&quot;,&quot;Quebec&quot;,
+&quot;ON&quot;,&quot;Ontario&quot;,
+&quot;MB&quot;,&quot;Manitoba&quot;,
+&quot;SK&quot;,&quot;Saskatchewan&quot;,
+&quot;AB&quot;,&quot;Alberta&quot;,
+&quot;BC&quot;,&quot;British Columbia&quot;,
+&quot;YT&quot;,&quot;Yukon&quot;,
+&quot;NT&quot;,&quot;Northwest Territories&quot;,
+&quot;NU&quot;,&quot;Nunavut&quot;,
+&quot;&quot;
+),
+
+
+&quot;Australia&quot;,
+CASE(UPPER([Lead].Opportunity_Province_State_Territory__c),
+&quot;Australian Capital Territory&quot;,&quot;Australian Capital Territor&quot;,
+&quot;New South Wales&quot;,&quot;New South Wales&quot;,
+&quot;Northern Territory&quot;,&quot;Northern Territory&quot;,
+&quot;Queensland&quot;,&quot;Queensland&quot;,
+&quot;South Australia&quot;,&quot;South Australia&quot;,
+&quot;Tasmania&quot;,&quot;Tasmania&quot;,
+&quot;Victoria&quot;,&quot;Victoria&quot;,
+&quot;Western Australia&quot;,&quot;Western Australia&quot;,
+&quot;ACT&quot;,&quot;Australian Capital Territor&quot;,
+&quot;NSW&quot;,&quot;New South Wales&quot;,
+&quot;QLD&quot;,&quot;Queensland&quot;,
+&quot;SA&quot;,&quot;South Australia&quot;,
+&quot;TAS&quot;,&quot;Tasmania&quot;,
+&quot;VIC&quot;,&quot;Victoria&quot;,
+&quot;WA&quot;,&quot;Western Australia&quot;,
+&quot;NT&quot;,&quot;Northern Territory&quot;,
+&quot;&quot;
+),&quot;&quot;
+)
+</stringValue>
+            </value>
+        </processMetadataValues>
+        <name>formula_5_myRule_4_A1_0289682334</name>
+        <dataType>String</dataType>
+        <expression>Case( {!myVariable_current.Country} ,
+&quot;United States&quot;,
+Case( UPPER({!myVariable_current.Opportunity_Province_State_Territory__c} ),
+&quot;ALABAMA&quot;, &quot;Alabama&quot;,
+&quot;ALASKA&quot; , &quot;Alaska&quot;,
+&quot;ARIZONA&quot;, &quot;Arizona&quot;,
+&quot;ARKANSAS&quot;,&quot;Arkansas&quot;,
+&quot;CALIFORNIA&quot;,&quot;California&quot;,
+&quot;CALIFORNIA&quot;,&quot;California&quot;,
+&quot;CONNECTICUT&quot;,&quot;Connecticut&quot;,
+&quot;DELAWARE&quot;,&quot;Delaware&quot;,
+&quot;FLORIDA&quot;,&quot;Florida&quot;,
+&quot;GEORGIA&quot;,&quot;Georgia&quot;,
+&quot;HAWAII&quot;,&quot;Hawaii&quot;,
+&quot;IDAHO&quot;,&quot;Idaho&quot;,
+&quot;ILLINOIS&quot;,&quot;Illinois&quot;,
+&quot;INDIANA&quot;,&quot;Indiana&quot;,
+&quot;IOWA&quot;,&quot;Iowa&quot;,
+&quot;KANSAS&quot;,&quot;Kansas&quot;,
+&quot;KENTUCKY&quot;,&quot;Kentucky&quot;,
+&quot;LOUISIANA&quot;,&quot;Louisiana&quot;,
+&quot;MAINE&quot;,&quot;Maine&quot;,
+&quot;MARYLAND&quot;,&quot;Maryland&quot;,
+&quot;MASSACHUSETTS&quot;,&quot;Massachusetts&quot;,
+&quot;MICHIGAN&quot;,&quot;Michigan&quot;,
+&quot;MINNESOTA&quot;,&quot;Minnesota&quot;,
+&quot;MISSISSIPPI&quot;,&quot;Mississippi&quot;,
+&quot;MISSOURI&quot;,&quot;Missouri&quot;,
+&quot;NEBRASKA&quot;,&quot;Nebraska&quot;,
+&quot;NEVADA&quot;,&quot;Nevada&quot;,
+&quot;NEW HAMPSHIRE&quot;,&quot;New Hampshire&quot;,
+&quot;NEW JERSEY&quot;,&quot;New Jersey&quot;,
+&quot;New Mexico&quot;,&quot;New Mexico&quot;,
+&quot;NEW YORK&quot;,&quot;New York&quot;,
+&quot;NORTH CAROLINA&quot;,&quot;North Carolina&quot;,
+&quot;NORTH DAKOTA&quot;,&quot;North Dakota&quot;,
+&quot;OHIO&quot;,&quot;Ohio&quot;,
+&quot;OKLAHOMA&quot;,&quot;Oklahoma&quot;,
+&quot;OREGON&quot;,&quot;Oregon&quot;,
+&quot;PENNSYLVANIA&quot;,&quot;Pennsylvania&quot;,
+&quot;RHODE ISLAND&quot;,&quot;Rhode Island&quot;,
+&quot;SOUTH CAROLINA&quot;,&quot;South Carolina&quot;,
+&quot;SOUTH DAKOTA&quot;,&quot;South Dakota&quot;,
+&quot;TENNESSEE&quot;,&quot;Tennessee&quot;,
+&quot;TEXAS&quot;,&quot;Texas&quot;,
+&quot;UTAH&quot;,&quot;Utah&quot;,
+&quot;VERMONT&quot;,&quot;Vermont&quot;,
+&quot;VIRGINIA&quot;,&quot;Virginia&quot;,
+&quot;WASHINGTON&quot;,&quot;Washington&quot;,
+&quot;WEST VIRGINIA&quot;,&quot;West Virginia&quot;,
+&quot;WISCONSIN&quot;,&quot;Wisconsin&quot;,
+&quot;WYOMING&quot;,&quot;Wyoming&quot;,
+
+
+&quot;AL&quot;,&quot;Alabama&quot;,
+&quot;AK&quot;,&quot;Alaska&quot;,
+&quot;AZ&quot;,&quot;Arizona&quot;,
+&quot;AR&quot;,&quot;Arkansas&quot;,
+&quot;CA&quot;,&quot;California&quot;,
+&quot;CO&quot;,&quot;Colorado&quot;,
+&quot;CT&quot;,&quot;Connecticut&quot;,
+&quot;DE&quot;,&quot;Delaware&quot;,
+&quot;FL&quot;,&quot;Florida&quot;,
+&quot;GA&quot;,&quot;Georgia&quot;,
+&quot;HI&quot;,&quot;Hawaii&quot;,
+&quot;ID&quot;,&quot;Idaho&quot;,
+&quot;IL&quot;,&quot;Illinois&quot;,
+&quot;IN&quot;,&quot;Indiana&quot;,
+&quot;IA&quot;,&quot;Iowa&quot;,
+&quot;KS&quot;,&quot;Kansas&quot;,
+&quot;KY&quot;,&quot;Kentucky&quot;,
+&quot;LA&quot;,&quot;Louisiana&quot;,
+&quot;ME&quot;,&quot;Maine&quot;,
+&quot;MD&quot;,&quot;Maryland&quot;,
+&quot;MA&quot;,&quot;Massachusetts&quot;,
+&quot;MI&quot;,&quot;Michigan&quot;,
+&quot;MN&quot;,&quot;Minnesota&quot;,
+&quot;MS&quot;,&quot;Mississippi&quot;,
+&quot;MO&quot;,&quot;Missouri&quot;,
+&quot;MT&quot;,&quot;Montana&quot;,
+&quot;NE&quot;,&quot;Nebraska&quot;,
+&quot;NV&quot;,&quot;Nevada&quot;,
+&quot;NH&quot;,&quot;New Hampshire&quot;,
+&quot;NJ&quot;,&quot;New Jersey&quot;,
+&quot;NM&quot;,&quot;New Mexico&quot;,
+&quot;NY&quot;,&quot;New York&quot;,
+&quot;NC&quot;,&quot;North Carolina&quot;,
+&quot;ND&quot;,&quot;North Dakota&quot;,
+&quot;OH&quot;,&quot;Ohio&quot;,
+&quot;OK&quot;,&quot;Oklahoma&quot;,
+&quot;OR&quot;,&quot;Oregon&quot;,
+&quot;PA&quot;,&quot;Pennsylvania&quot;,
+&quot;RI&quot;,&quot;Rhode Island&quot;,
+&quot;SC&quot;,&quot;South Carolina&quot;,
+&quot;SD&quot;,&quot;South Dakota&quot;,
+&quot;TN&quot;,&quot;Tennessee&quot;,
+&quot;TX&quot;,&quot;Texas&quot;,
+&quot;UT&quot;,&quot;Utah&quot;,
+&quot;VT&quot;,&quot;Vermont&quot;,
+&quot;VA&quot;,&quot;Virginia&quot;,
+&quot;WA&quot;,&quot;Washington&quot;,
+&quot;WV&quot;,&quot;West Virginia&quot;,
+&quot;WI&quot;,&quot;Wisconsin&quot;,
+&quot;WY&quot;,&quot;Wyoming&quot;,
+&quot;&quot;
+),
+
+&quot;Canada&quot;,
+CASE(UPPER({!myVariable_current.Opportunity_Province_State_Territory__c}),
+
+&quot;Newfoundland and Labrador&quot;,&quot;Newfoundland and Labrador&quot;,
+&quot;Prince Edward Island&quot;,&quot;Prince Edward Island&quot;,
+&quot;Nova Scotia&quot;,&quot;Nova Scotia&quot;,
+&quot;New Brunswick&quot;,&quot;New Brunswick&quot;,
+&quot;Quebec&quot;,&quot;Quebec&quot;,
+&quot;Ontario&quot;,&quot;Ontario&quot;,
+&quot;Manitoba&quot;,&quot;Manitoba&quot;,
+&quot;Saskatchewan&quot;,&quot;Saskatchewan&quot;,
+&quot;Alberta&quot;,&quot;Alberta&quot;,
+&quot;British Columbia&quot;,&quot;British Columbia&quot;,
+&quot;Yukon&quot;,&quot;Yukon&quot;,
+&quot;Northwest Territories&quot;,&quot;Northwest Territories&quot;,
+&quot;Nunavut&quot;,&quot;Nunavut&quot;,
+
+
+&quot;NL&quot;,&quot;Newfoundland and Labrador&quot;,
+&quot;PE&quot;,&quot;Prince Edward Island&quot;,
+&quot;NS&quot;,&quot;Nova Scotia&quot;,
+&quot;NB&quot;,&quot;New Brunswick&quot;,
+&quot;QC&quot;,&quot;Quebec&quot;,
+&quot;ON&quot;,&quot;Ontario&quot;,
+&quot;MB&quot;,&quot;Manitoba&quot;,
+&quot;SK&quot;,&quot;Saskatchewan&quot;,
+&quot;AB&quot;,&quot;Alberta&quot;,
+&quot;BC&quot;,&quot;British Columbia&quot;,
+&quot;YT&quot;,&quot;Yukon&quot;,
+&quot;NT&quot;,&quot;Northwest Territories&quot;,
+&quot;NU&quot;,&quot;Nunavut&quot;,
+&quot;&quot;
+),
+
+
+&quot;Australia&quot;,
+CASE(UPPER({!myVariable_current.Opportunity_Province_State_Territory__c}),
+&quot;Australian Capital Territory&quot;,&quot;Australian Capital Territor&quot;,
+&quot;New South Wales&quot;,&quot;New South Wales&quot;,
+&quot;Northern Territory&quot;,&quot;Northern Territory&quot;,
+&quot;Queensland&quot;,&quot;Queensland&quot;,
+&quot;South Australia&quot;,&quot;South Australia&quot;,
+&quot;Tasmania&quot;,&quot;Tasmania&quot;,
+&quot;Victoria&quot;,&quot;Victoria&quot;,
+&quot;Western Australia&quot;,&quot;Western Australia&quot;,
+&quot;ACT&quot;,&quot;Australian Capital Territor&quot;,
+&quot;NSW&quot;,&quot;New South Wales&quot;,
+&quot;QLD&quot;,&quot;Queensland&quot;,
+&quot;SA&quot;,&quot;South Australia&quot;,
+&quot;TAS&quot;,&quot;Tasmania&quot;,
+&quot;VIC&quot;,&quot;Victoria&quot;,
+&quot;WA&quot;,&quot;Western Australia&quot;,
+&quot;NT&quot;,&quot;Northern Territory&quot;,
+&quot;&quot;
+),&quot;&quot;
+)</expression>
+    </formulas>
+    <interviewLabel>Set_Lead_Country-3_InterviewLabel</interviewLabel>
+    <label>Set Lead Country and State</label>
+    <processMetadataValues>
+        <name>ObjectType</name>
+        <value>
+            <stringValue>Lead</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>ObjectVariable</name>
+        <value>
+            <elementReference>myVariable_current</elementReference>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OldObjectVariable</name>
+        <value>
+            <elementReference>myVariable_old</elementReference>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>TriggerType</name>
+        <value>
+            <stringValue>onAllChanges</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>Workflow</processType>
+    <recordUpdates>
+        <processMetadataValues>
+            <name>evaluationType</name>
+            <value>
+                <stringValue>always</stringValue>
+            </value>
+        </processMetadataValues>
+        <processMetadataValues>
+            <name>extraTypeInfo</name>
+        </processMetadataValues>
+        <processMetadataValues>
+            <name>isChildRelationship</name>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </processMetadataValues>
+        <processMetadataValues>
+            <name>reference</name>
+            <value>
+                <stringValue>[Lead]</stringValue>
+            </value>
+        </processMetadataValues>
+        <processMetadataValues>
+            <name>referenceTargetField</name>
+        </processMetadataValues>
+        <name>myRule_1_A1</name>
+        <label>Update the Country</label>
+        <locationX>100</locationX>
+        <locationY>200</locationY>
+        <connector>
+            <targetReference>myDecision3</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <processMetadataValues>
+                <name>implicit</name>
+                <value>
+                    <booleanValue>true</booleanValue>
+                </value>
+            </processMetadataValues>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>myVariable_current.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <processMetadataValues>
+                <name>dataType</name>
+                <value>
+                    <stringValue>String</stringValue>
+                </value>
+            </processMetadataValues>
+            <processMetadataValues>
+                <name>isRequired</name>
+                <value>
+                    <booleanValue>false</booleanValue>
+                </value>
+            </processMetadataValues>
+            <processMetadataValues>
+                <name>leftHandSideLabel</name>
+                <value>
+                    <stringValue>Country</stringValue>
+                </value>
+            </processMetadataValues>
+            <processMetadataValues>
+                <name>leftHandSideReferenceTo</name>
+                <value>
+                    <stringValue></stringValue>
+                </value>
+            </processMetadataValues>
+            <processMetadataValues>
+                <name>rightHandSideType</name>
+                <value>
+                    <stringValue>Formula</stringValue>
+                </value>
+            </processMetadataValues>
+            <field>Country</field>
+            <value>
+                <elementReference>formula_2_myRule_1_A1_7173447680</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Lead</object>
+    </recordUpdates>
+    <recordUpdates>
+        <processMetadataValues>
+            <name>evaluationType</name>
+            <value>
+                <stringValue>always</stringValue>
+            </value>
+        </processMetadataValues>
+        <processMetadataValues>
+            <name>extraTypeInfo</name>
+        </processMetadataValues>
+        <processMetadataValues>
+            <name>isChildRelationship</name>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </processMetadataValues>
+        <processMetadataValues>
+            <name>reference</name>
+            <value>
+                <stringValue>[Lead]</stringValue>
+            </value>
+        </processMetadataValues>
+        <processMetadataValues>
+            <name>referenceTargetField</name>
+        </processMetadataValues>
+        <name>myRule_4_A1</name>
+        <label>Set State/Province</label>
+        <locationX>400</locationX>
+        <locationY>200</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <processMetadataValues>
+                <name>implicit</name>
+                <value>
+                    <booleanValue>true</booleanValue>
+                </value>
+            </processMetadataValues>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>myVariable_current.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <processMetadataValues>
+                <name>dataType</name>
+                <value>
+                    <stringValue>String</stringValue>
+                </value>
+            </processMetadataValues>
+            <processMetadataValues>
+                <name>isRequired</name>
+                <value>
+                    <booleanValue>false</booleanValue>
+                </value>
+            </processMetadataValues>
+            <processMetadataValues>
+                <name>leftHandSideLabel</name>
+                <value>
+                    <stringValue>Province/State</stringValue>
+                </value>
+            </processMetadataValues>
+            <processMetadataValues>
+                <name>leftHandSideReferenceTo</name>
+                <value>
+                    <stringValue></stringValue>
+                </value>
+            </processMetadataValues>
+            <processMetadataValues>
+                <name>rightHandSideType</name>
+                <value>
+                    <stringValue>Formula</stringValue>
+                </value>
+            </processMetadataValues>
+            <field>State</field>
+            <value>
+                <elementReference>formula_5_myRule_4_A1_0289682334</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Lead</object>
+    </recordUpdates>
+    <startElementReference>myDecision</startElementReference>
+    <status>Draft</status>
+    <variables>
+        <name>myVariable_current</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>true</isOutput>
+        <objectType>Lead</objectType>
+    </variables>
+    <variables>
+        <name>myVariable_old</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Lead</objectType>
+    </variables>
+</Flow>

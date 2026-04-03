@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Old_Product__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Temporary field until we go live with all the new products</description>
+    <label>Old Product</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Primary_Quote_must_be_approved_for_WIP</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  ISCHANGED(StageName),
+  OR(
+    ISPICKVAL(StageName, "WIP"),
+    ISPICKVAL(StageName, "Closed Won")
+  ),
+  OR(
+    ISBLANK(SBQQ__PrimaryQuote__c),
+    TEXT(SBQQ__PrimaryQuote__r.SBQQ__Status__c) &lt;&gt; "Approved"
+  )
+)</errorConditionFormula>
+    <errorMessage>Primary Quote must be Approved before moving the Opportunity to Closed WIP or Closed Won</errorMessage>
+</ValidationRule>

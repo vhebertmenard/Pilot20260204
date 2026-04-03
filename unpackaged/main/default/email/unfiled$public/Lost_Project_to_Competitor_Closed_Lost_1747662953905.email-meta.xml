@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Follow up on opportunities lost due to customer going with Competitor</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>Lost Project to Competitor - Closed Lost</name>
+    <relatedEntityType>Opportunity</relatedEntityType>
+    <style>none</style>
+    <subject>{{{Opportunity.Account_Name_Text__c}}} - [project description] - Thank You from BOXX Modular</subject>
+    <type>custom</type>
+    <uiType>SFX</uiType>
+</EmailTemplate>

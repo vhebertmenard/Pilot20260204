@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>2025 - Classroom - CC-01232</name>
+    <style>none</style>
+    <subject>Affordable Classroom Building for {!Account.Name}</subject>
+    <textOnly>Hello! Looking for efficient classroom solution to accommodate a growing student population?
+
+BOXX Modular currently has pre-owned modular classrooms available for rent or sale to support your growing educational needs.
+
+
+View the details:
+➡️ 24&apos; x 64&apos; Used Modular Classroom Buildings
+https://www.boxxmodular.com/used-modular/cc-01232/
+
+
+Explore more on our website — our team is here to help you find the perfect
+modular solution:
+➡️ View used building inventory
+ https://www.boxxmodular.com/used-modular/?restroom=0&amp;areamin=0&amp;areamax=null
+➡️ View modular classrooms
+https://www.boxxmodular.com/classrooms/
+
+
+To connect with us for more information:
+📩 Reply to this email
+🌐 Request a quote on our website - https://www.boxxmodular.com/quote-request/
+📞 Call 877-966-7839 to speak with one of our local experts
+
+We are here to help!</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>55.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>Set Total change order amount on Quote from Quote Lines</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>ChangeOrderAmountAddition</name>
+        <dataType>Currency</dataType>
+        <expression>{!$Record.SBQQ__Quote__r.Total_Change_Order_Amount__c}+{!$Record.SBQQ__NetTotal__c}</expression>
+        <scale>2</scale>
+    </formulas>
+    <interviewLabel>Set Total change order amount on Quote {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Set Total change order amount on Quote</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Add_Change_order_to_total_change_order_amount_on_Quote</name>
+        <label>Add Change order to total change order amount on Quote</label>
+        <locationX>176</locationX>
+        <locationY>335</locationY>
+        <inputAssignments>
+            <field>Total_Change_Order_Amount__c</field>
+            <value>
+                <elementReference>ChangeOrderAmountAddition</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record.SBQQ__Quote__r</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Add_Change_order_to_total_change_order_amount_on_Quote</targetReference>
+        </connector>
+        <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>SBQQ__ProductFamily__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Change Order</stringValue>
+            </value>
+        </filters>
+        <object>SBQQ__QuoteLine__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

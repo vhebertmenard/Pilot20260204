@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>2025 - Q2 - MPA (60) - FBA</name>
+    <style>none</style>
+    <subject>Want The Chance To Discuss How MPA&apos;s Financial Facilities Can Benefit {!Account.Name} In Person?</subject>
+    <textOnly>We&apos;re thrilled to be attending the Florida Bankers Association (FBA) 137th Annual Meeting Tradeshow starting this Sunday June 8th through to Wednesday the 11th!
+
+⭐ Come visit us at booth 113
+⭐ Participate in our giveaway, where the winner will take home a Yeti Camino Carryall 
+⭐ Claim FBA tradeshow-exclusive coupons for our Disaster Recovery Program 
+
+We&apos;re looking forward to discussing how our dedicated team can help support seamless operations and keep your money moving during crucial phases such as remodeling, expansions, new construction, and disaster recovery.
+
+Until then, explore our expertly designed buildings and continuity services:
+➡️ Modular Bank &amp; Financial Facility Buildings
+https://www.boxxmodular.com/specialty/bank-credit-union-buildings/
+➡️ Rapid Disaster Recovery Program
+https://www.boxxmodular.com/about/disaster-recovery/
+
+Can&apos;t wait until the tradeshow? Connect with us today:
+📩 Reply to this email
+📞 Call 888-233-1584 to speak with an MPA expert
+🌐 Request a quote
+https://www.boxxmodular.com/quote-request/
+
+For over 60 years, MPA Systems has been here to help!</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

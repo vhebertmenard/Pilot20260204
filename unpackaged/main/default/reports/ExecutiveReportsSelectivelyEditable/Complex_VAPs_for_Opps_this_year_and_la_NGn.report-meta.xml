@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <aggregates>
+        <calculatedFormula>BucketField_40299492:UNIQUE</calculatedFormula>
+        <datatype>number</datatype>
+        <developerName>FORMULA1</developerName>
+        <downGroupingContext>Opportunity$Name</downGroupingContext>
+        <isActive>false</isActive>
+        <isCrossBlock>false</isCrossBlock>
+        <masterLabel>count</masterLabel>
+        <scale>2</scale>
+    </aggregates>
+    <buckets>
+        <bucketType>text</bucketType>
+        <developerName>BucketField_40299492</developerName>
+        <masterLabel>Product Cat</masterLabel>
+        <nullTreatment>n</nullTreatment>
+        <otherBucketLabel>Other</otherBucketLabel>
+        <sourceColumnName>Opportunity.SBQQ__Quotes2__r.SBQQ__LineItems__r$SBQQ__ProductFamily__c</sourceColumnName>
+        <useOther>true</useOther>
+        <values>
+            <sourceValues>
+                <sourceValue>Assembly Complex</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Bank Building</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Classroom Complex</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Classrooms</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Complex</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Daycare Complex</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Field Offices</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Kiosks</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Lavatory Complex</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Lavatories</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Medical Complex</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Mobile Offices</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Office Complexes</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Offices</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Single Offices</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Skidded Field Offices</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Wheeled</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Designer Offices</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Dorms</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>Refurb Units</sourceValue>
+            </sourceValues>
+            <value>Units</value>
+        </values>
+        <values>
+            <sourceValues>
+                <sourceValue>Carry On</sourceValue>
+            </sourceValues>
+            <sourceValues>
+                <sourceValue>VAPS</sourceValue>
+            </sourceValues>
+            <value>VAPS</value>
+        </values>
+    </buckets>
+    <chart>
+        <backgroundColor1>#FFFFFF</backgroundColor1>
+        <backgroundColor2>#FFFFFF</backgroundColor2>
+        <backgroundFadeDir>Diagonal</backgroundFadeDir>
+        <chartSummaries>
+            <axisBinding>y</axisBinding>
+            <column>RowCount</column>
+        </chartSummaries>
+        <chartType>HorizontalBarStacked</chartType>
+        <enableHoverLabels>false</enableHoverLabels>
+        <expandOthers>true</expandOthers>
+        <groupingColumn>Opportunity$Owner.BDG_Branch__c</groupingColumn>
+        <legendPosition>Right</legendPosition>
+        <location>CHART_BOTTOM</location>
+        <secondaryGroupingColumn>BucketField_40299492</secondaryGroupingColumn>
+        <showAxisLabels>true</showAxisLabels>
+        <showPercentage>false</showPercentage>
+        <showTotal>false</showTotal>
+        <showValues>false</showValues>
+        <size>Medium</size>
+        <summaryAxisRange>Auto</summaryAxisRange>
+        <textColor>#000000</textColor>
+        <textSize>12</textSize>
+        <titleColor>#000000</titleColor>
+        <titleSize>18</titleSize>
+    </chart>
+    <columns>
+        <field>Opportunity$CloseDate</field>
+    </columns>
+    <columns>
+        <field>Opportunity$Owner</field>
+    </columns>
+    <columns>
+        <field>Opportunity$StageName</field>
+    </columns>
+    <columns>
+        <field>Opportunity.SBQQ__Quotes2__r.SBQQ__LineItems__r$SBQQ__ProductName__c</field>
+    </columns>
+    <columns>
+        <field>Opportunity.SBQQ__Quotes2__r.SBQQ__LineItems__r$SBQQ__ProductFamily__c</field>
+    </columns>
+    <columns>
+        <field>Opportunity.SBQQ__Quotes2__r.SBQQ__LineItems__r$Product_Type__c</field>
+    </columns>
+    <columns>
+        <field>Opportunity.SBQQ__Quotes2__r.SBQQ__LineItems__r$Product_Transaction_Category__c</field>
+    </columns>
+    <columns>
+        <field>Opportunity.SBQQ__Quotes2__r.SBQQ__LineItems__r$Trans_Category__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Opportunity$Actual_Contract_Value__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Opportunity$Profit_Production_Primary_Quote__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Opportunity.SBQQ__Quotes2__r.SBQQ__LineItems__r$Weighted_Profit_Production__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Opportunity$Probability</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>CDF1</field>
+    </columns>
+    <crossFilters>
+        <operation>with</operation>
+        <primaryTableColumn>Opportunity$Id</primaryTableColumn>
+        <relatedTable>OpportunityLineItem</relatedTable>
+        <relatedTableJoinColumn>Opportunity</relatedTableJoinColumn>
+    </crossFilters>
+    <currency>USD</currency>
+    <customDetailFormulas>
+        <calculatedFormula>IF(SBQQ__QuoteLine__c.SBQQ__ProductFamily__c = &quot;VAPS&quot;, 1, 0)</calculatedFormula>
+        <dataType>Double</dataType>
+        <developerName>CDF1</developerName>
+        <label>VAPS Count</label>
+        <scale>0</scale>
+    </customDetailFormulas>
+    <description>Shows units and vaps on same opportunity for US for this year and last
+Select wanted Unit product family in filter #4</description>
+    <filter>
+        <booleanFilter>1 AND 2 AND (3 OR 4)</booleanFilter>
+        <criteriaItems>
+            <column>Opportunity$Owner.BDG_Division__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Modular Solutions</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Opportunity$Owner.BDG_Department__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>MSS US,MSS US MP,MSS US Vanguard,MPA,MSS US East,MSS US Southwest</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Opportunity.SBQQ__Quotes2__r.SBQQ__LineItems__r$SBQQ__ProductFamily__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>VAPS,Carry On</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Opportunity.SBQQ__Quotes2__r.SBQQ__LineItems__r$SBQQ__ProductFamily__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>contains</operator>
+            <value>Wheeled</value>
+        </criteriaItems>
+    </filter>
+    <format>Matrix</format>
+    <groupingsAcross>
+        <dateGranularity>Day</dateGranularity>
+        <field>BucketField_40299492</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsAcross>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Opportunity$Owner.BDG_Branch__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Opportunity$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Complex &amp; VAPs for this year &amp; Last US</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>Opportunities_with_Quotes_Quote_Lines_Test__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Opportunity$CloseDate</dateColumn>
+        <interval>INTERVAL_PREVCURFY</interval>
+    </timeFrameFilter>
+</Report>

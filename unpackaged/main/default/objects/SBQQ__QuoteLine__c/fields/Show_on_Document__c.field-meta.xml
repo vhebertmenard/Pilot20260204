@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Show_on_Document__c</fullName>
+    <formula>IF(
+  ISBLANK(SBQQ__Group__c),
+  FALSE,
+  AND(
+    SBQQ__Group__r.External__c,
+    NOT(SBQQ__Group__r.SBQQ__Optional__c),
+    NOT(SBQQ__Group__r.Joint_Venture_Line_Items__c)
+  )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Show on Document</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

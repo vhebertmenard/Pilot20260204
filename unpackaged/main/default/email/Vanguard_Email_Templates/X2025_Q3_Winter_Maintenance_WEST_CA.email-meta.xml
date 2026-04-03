@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>2025 - Q4 - Winter Maintenance (WEST CA)</name>
+    <style>none</style>
+    <subject>Are Your BOXX Buildings Ready for Winter? We Can Help Your Team Prepare</subject>
+    <textOnly>Winter is fast approaching. With the seasonal change upon us, it’s time to ready your modular buildings for the cold weather.
+
+As we transition into the winter months, we’d like to remind you of the essential seasonal maintenance and servicing tasks required for your BOXX Modular buildings. Completing these items is critical to ensuring your buildings remain fully functional and continue to provide your teams with the reliable space they need to complete their projects.
+
+This winter, you&apos;ll need to ensure:
+✅ Your BARD HVAC system has been serviced for heating by a qualified technician.
+✅ All modular units with plumbing and/or fixtures have been properly winterized if power will be disconnected or units will be left unheated (i.e. winter breaks or prior to a unit being returned).
+
+Need Winterization Guidance?
+❄️ Visit our online Maintenance Guide
+https://www.boxxmodular.ca/boxx-maintenance-w/
+
+To complete required maintenance, you are free to:
+1️⃣ Coordinate all required servicing and winterization directly, or
+2️⃣ Contact us to coordinate the required servicing (charges may apply)
+
+For questions, guidance, and planning maintenance services, contact us today by:
+📩 Replying to this email
+📞 Calling 888-900-2699 to connect with your local branch
+
+Together, we&apos;ll help your team ensure your buildings are ready for this winter.</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

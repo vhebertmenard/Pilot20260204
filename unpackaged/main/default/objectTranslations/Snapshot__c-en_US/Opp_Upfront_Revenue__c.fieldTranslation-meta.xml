@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+        <label><!-- Opp Upfront Revenue --></label>
+        <name>Opp_Upfront_Revenue__c</name>
+    </CustomFieldTranslation>

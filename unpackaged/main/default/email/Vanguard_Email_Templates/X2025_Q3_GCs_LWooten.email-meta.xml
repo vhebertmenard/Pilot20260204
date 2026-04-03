@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>2025 - Q3 - GCs LWooten</name>
+    <style>none</style>
+    <subject>Need on-site office space for {!Account.Name}?</subject>
+    <textOnly>Hello! Working on a construction project and need reliable office space?
+BOXX Modular has office trailers and modular office complexes in multiple sizes, ready to support your busy job site.
+
+
+Our fast delivery, along with flexible leasing and purchasing options, ensures you get the office space you need without delays.
+
+
+Find the perfect building for your project:
+➡️ View Mobile Offices Available
+https://www.boxxmodular.com/offices/mobile/
+➡️ View Office Complexes Available
+https://www.boxxmodular.com/offices/complexes/
+
+
+To connect with us for more information:
+📞 Call 864-670-0080 to speak with our local expert
+
+
+We are here to help!</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

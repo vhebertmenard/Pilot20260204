@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <environments>Default</environments>
+    <formulas>
+        <name>SearchFilter</name>
+        <dataType>String</dataType>
+        <expression>CASE({!$Record.Record_Type_Name__c} ,
+&quot;BD Lodging&quot;, &quot;LG&quot;,
+&quot;BD Disaster&quot;, &quot;DR&quot;,
+&quot;BD Workforce&quot;, &quot;WF&quot;,
+&quot;BD Modular&quot;, &quot;MS&quot;,
+&quot;BD Energy&quot;, &quot;ES&quot;,&quot;&quot;)</expression>
+    </formulas>
+    <interviewLabel>Set Search Filter on Quote {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Set Search Filter on Quote</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Search_Filter</name>
+        <label>Update Search Filter</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>Search_Filter__c</field>
+            <value>
+                <elementReference>SearchFilter</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Search_Filter</targetReference>
+        </connector>
+        <filterFormula>ISNEW() || ISCHANGED({!$Record.RecordType.Id})</filterFormula>
+        <object>SBQQ__Quote__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

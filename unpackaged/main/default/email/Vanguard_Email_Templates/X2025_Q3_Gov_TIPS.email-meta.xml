@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>2025 - Q3 -Gov TIPS</name>
+    <style>none</style>
+    <subject>Affordable Building for {!Account.Name} through TIPS</subject>
+    <textOnly>Hello!  Are you currently looking at options to expand your department’s office space?
+
+BOXX Modular provides modular buildings to government teams like yours and is an approved TIPS vendor, which means you can skip the lengthy bidding process and move forward quickly.
+
+
+View Our Products:
+➡️ Modular Offices
+https://www.boxxmodular.com/offices/complexes/
+➡️ Specialty Custom Buildings
+https://www.boxxmodular.com/specialty/
+
+
+To connect with us for more information:
+📩 Reply to this email
+🌐 Request a quote on our website
+https://www.boxxmodular.com/quote-request/
+📞 Call 877-966-7839 to speak with one of our local experts
+
+
+We are here to help!</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

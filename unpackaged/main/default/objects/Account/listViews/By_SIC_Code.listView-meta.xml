@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>By_SIC_Code</fullName>
+    <columns>ACCOUNT.INDUSTRY</columns>
+    <columns>Industry_Segment__c</columns>
+    <columns>SIC_Code__c</columns>
+    <columns>SIC_Code_Description__c</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ACCOUNT.ADDRESS1_STATE_CODE</columns>
+    <columns>CORE.USERS.ALIAS</columns>
+    <columns>ACCOUNT.LAST_UPDATE</columns>
+    <columns>ACCOUNT.CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ACCOUNT.TYPE</field>
+        <operation>equals</operation>
+        <value>Customer,Prospect</value>
+    </filters>
+    <filters>
+        <field>Active__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <filters>
+        <field>ACCOUNT.RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Account.MSS_Record_Type</value>
+    </filters>
+    <filters>
+        <field>SIC_Code_Description__c</field>
+        <operation>equals</operation>
+        <value>01-Agriculture/Forestry/Fishing,02-Veterinarians,07-Agricultural Services,08-Forestry</value>
+    </filters>
+    <label>By SIC Code</label>
+    <sharedTo>
+        <group>All_BD_Users</group>
+    </sharedTo>
+</ListView>

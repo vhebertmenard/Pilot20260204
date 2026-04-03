@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>2025-Q3-MPA</name>
+    <style>none</style>
+    <subject>Backup for {!Account.Name} during disruptions</subject>
+    <textOnly>Hello! Is your financial institution ready to stay fully operational during remodels, expansions, or disaster recovery efforts?
+
+MPA Systems delivers modular buildings designed for banks and credit unions, helping ensure business continuity with flexible lease or purchase options.
+
+
+Explore our solutions:
+➡️ Modular Financial Buildings
+https://www.boxxmodular.com/specialty/bank-credit-union-buildings/
+➡️ Rapid Disaster Recovery Program
+https://www.boxxmodular.com/about/disaster-recovery/
+
+
+Want more information? Connect with us:
+📩 Reply to this email
+📞 Call 888-233-1584 to speak with a local expert
+🌐 Request a quote - https://www.boxxmodular.com/quote-request/
+
+For over 60 years, MPA Systems has been here to help!</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

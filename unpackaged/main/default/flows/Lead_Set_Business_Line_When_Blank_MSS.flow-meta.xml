@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>62.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>Set Business Line to MSS for applicable leads when blank from manual creation</description>
+    <environments>Default</environments>
+    <interviewLabel>Lead - Set Business Line When Blank - MSS {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Lead - Set Business Line When Blank - MSS</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <description>Update Business Line to MSS on Lead, when field is blank and branch Division is MSS</description>
+        <name>Update_Business_Line_to_MSS</name>
+        <label>Update Business Line to MSS</label>
+        <locationX>176</locationX>
+        <locationY>287</locationY>
+        <filterLogic>or</filterLogic>
+        <filters>
+            <field>Division__c</field>
+            <operator>Contains</operator>
+            <value>
+                <stringValue>MSS</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Division__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>MPA, Corporate</stringValue>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Business_Line__c</field>
+            <value>
+                <stringValue>MSS</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Business_Line_to_MSS</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Business_Line__c</field>
+            <operator>EqualTo</operator>
+        </filters>
+        <object>Lead</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

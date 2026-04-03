@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>2025 - Q4- Education</name>
+    <style>none</style>
+    <subject>Affordable Classroom Building for {!Account.Name}</subject>
+    <textOnly>Hello! Planning ahead to accommodate next year’s growing student enrollment or embarking on a capital building project?
+
+BOXX Modular has flexible modular classroom options designed to help you expand efficiently and affordably.
+
+Choose from our ready-to-go EDUPlex classroom complexes or explore our custom classrooms built to your specific needs.
+
+
+➡️ View EDUPlex Classrooms
+https://www.boxxmodular.com/classrooms/eduplex/
+➡️ View Custom Classrooms
+https://www.boxxmodular.com/classrooms/custom-classrooms/
+
+
+To connect with us for more information:
+📩 Reply to this email
+🌐 Request a quote on our website - https://www.boxxmodular.com/quote-request/
+📞 Call 877-966-7839 to speak with one of our local experts
+
+
+We are here to help!</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

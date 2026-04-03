@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>2025 - Q1 - Mobile Offices L. Wooten</name>
+    <style>none</style>
+    <subject>Need on-site office space for your next {!Account.Name} project?</subject>
+    <textOnly>Hello! Need office space for your job site?
+BOXX Modular has office trailers and modular mobile offices in multiple sizes, ready to go when you need them.
+
+Our flexible leasing options and fast delivery ensure you get the office space without delays.
+
+
+Find the perfect building for your project:
+➡️ View Mobile Offices Available
+https://www.boxxmodular.com/offices/mobile/
+➡️ Request a Free Quote
+https://www.boxxmodular.com/quote-request/
+
+
+To connect with us for more information:
+📞 Call 864-670-0080 to speak with our local expert
+
+We are here to help!</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

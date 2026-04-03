@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Business_Type__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE(
+    RecordType.Name,
+    "BD WFS CPQ", "WFS",
+    "BD ES CPQ", "WFS",
+    "BD AUS CPQ", "WFS",
+    "BD Energy", "WFS",
+    "BD Lodging", "WFS",
+    "BD Workforce", "WFS",
+    "International (Australia)", "WFS",
+    "Workforce Accommodation", "WFS",
+
+    "BD Disaster", "MSS",
+    "BD Modular", "MSS",
+    "BD MSS", "MSS",
+    "BD MSS Major Projects", "MSS",
+    "BD BOXX CPQ", "MSS",
+
+    "Vanguard", "other",
+    "Consulting Services", "other",
+    "LodgeLink", "other",
+    "Equipment / Surface Rentals", "other",
+    "Logistics Only", "other",
+    "Space Rentals", "other",
+
+    "other"
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Business Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

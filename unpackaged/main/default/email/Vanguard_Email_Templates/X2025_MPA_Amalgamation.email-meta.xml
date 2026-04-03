@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>2025 MPA Amalgamation</name>
+    <style>none</style>
+    <subject>Transition from MPA Systems, LLC to BOXX Modular, Inc.</subject>
+    <textOnly>We are writing to inform you of an important corporate update. As part of a legal entity restructuring, MPA Systems, LLC has merged its operations with BOXX Modular, Inc.
+
+This transition reflects our continued commitment to delivering high-quality modular space rental and sales solutions to the financial services industry under a unified brand.
+
+While our legal entity has changed, our team and products all remain in place and we are dedicated to providing the same exceptional service you’ve come to expect.
+
+Please click here to read the full notice: https://www.dropbox.com/scl/fi/ziza4wdvzbfxg4vlnyq8y/MPA-Communication-Customer-with-remittance-and-W9.pdf?rlkey=tup8fgyn35m5ehgazh9olxuyz&amp;st=2w1ffmc5&amp;dl=0
+
+Reach out with any questions.
+
+
+Kind Regards,
+David Strong
+BOXX Modular (formerly MPA Systems)</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

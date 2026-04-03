@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Test - Closed Lost Opp template</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>Test - 05 2025 Emily</name>
+    <relatedEntityType>Opportunity</relatedEntityType>
+    <style>none</style>
+    <subject>Closed Lost Opps</subject>
+    <type>custom</type>
+    <uiType>SFX</uiType>
+</EmailTemplate>
